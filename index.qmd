@@ -1,7 +1,7 @@
 ---
-title: "Quarto Academic, PhD"
+title: "Hossein Moradi Rekabdarkolaee, Ph.D."
 description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
-image: "files/images/placeholder4.JPG"
+image: "files/images/kraken-medium.png"
 page-navigation: false
 toc: false
 #sidebar: false
@@ -12,36 +12,36 @@ about:
   template: trestles
   image-width: 70%
   links:
-    - icon: sun
-      text: Lab
+    - icon: github
+      text: Github
       href: https://www.github.com
       target: _blank
-    - icon: globe
-      text: Uprofile
-      href: https://baruch.cuny.edu
-      target: _blank
+    # - icon: globe
+    #   text: Uprofile
+    #   href: https://baruch.cuny.edu
+    #   target: _blank
     - icon: envelope
       text: E-mail
-      href: mailto:email@gmail.com    
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-      target: _blank
-    - icon: youtube
-      text: YouTube
-      href: https://www.youtube.com     
-      target: _blank 
+      href: mailto:hmrekab@bgsu.edu   
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://linkedin.com
+    #   target: _blank
+    # - icon: youtube
+    #   text: YouTube
+    #   href: https://www.youtube.com     
+    #   target: _blank 
     - text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
-      href: https://orcid.org
+      href: https://orcid.org/0000-0003-3449-4953
       target: _blank
     - text: "{{< ai clarivate >}} Web of Science"
-      href: https://www.webofscience.com  
+      href: https://www.webofscience.com/wos/author/record/GCX-9109-2022 
       target: _blank
-    - text: "{{< ai scopus >}} Scopus"
-      href: https://www.scopus.com
-      target: _blank
+    # - text: "{{< ai scopus >}} Scopus"
+    #   href: https://www.scopus.com
+    #   target: _blank
     - text: "{{< ai google-scholar >}} Google Scholar"
-      href: https://scholar.google.com
+      href: https://scholar.google.com/citations?user=K95emBkAAAAJ&hl=en
       target: _blank
 #    - text: "{{< ai researchgate >}} Research Gate"
 #      href: https://www.researchgate.net
@@ -85,13 +85,21 @@ I'm a template that you can fork to build your own website with easy adaptation 
 1. **Refine and polish** your content and design as needed.  
 1. ✅ Enjoy your new website!
 
+## Research Interests
+- Dimension Reduction
+- Functional Data Analysis
+- Applications in Environmental Health Data
+
 ## Experience
 
-- Researcher, Univerisity
+- Associate Professor, Bowling Green State Univerisity - Department of Business Analytics, Economics and Information Systems  (2025 - Present)
+- Assistant Professor, South Dakota State Univerisity - Department of Mathematics and Statistics  (2017 - 2025)
 
 ## Education
 
-- PhD, Univerisity
+- PhD, Virginia Commononmwealth University
+- Msc, 
+- Bsc, 
 
 :::
 
