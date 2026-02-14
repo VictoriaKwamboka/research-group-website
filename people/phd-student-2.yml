@@ -1,0 +1,8 @@
+    - path: "#"
+      image: "/files/images/jesto_pic.jpeg"
+      title: "Jesto"
+      lastname: "Peter"
+      subtitle: "PhD Student"
+      categories: [PhD Student]
+      started: "[2024]"
+      ended: "[Year]"

@@ -1,0 +1,8 @@
+    - path: "#"
+      image: "/files/profiles/profile6.jpg"
+      title: "[Student Name]"
+      lastname: "[Last Name]"
+      subtitle: "PhD Student"
+      categories: [PhD Student]
+      started: "[Year]"
+      ended: "[Year]"

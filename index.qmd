@@ -1,29 +1,9 @@
 ---
-title: "Hossein Moradi Rekabdarkolaee, Ph.D."
-description-meta: "Your Website Description"
-image: "files/images/moradi_bgsu_image.png"
+title: "Research Group Name"
+description-meta: "Your Research Group Description"
 page-navigation: false
 toc: false
 page-layout: full
-
-about:
-  id: hero-heading
-  template: trestles
-  image-width: 70%
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/hosseinmoradi100
-      target: _blank
-    - icon: envelope
-      text: E-mail
-      href: mailto:your-email@university.edu
-    - text: "{{< ai orcid >}} ORCID"
-      href: https://orcid.org/YOUR-ORCID-ID
-      target: _blank
-    - text: "{{< ai google-scholar >}} Google Scholar"
-      href: https://scholar.google.com/citations?user=K95emBkAAAAJ&hl=en
-      target: _blank
 
 listing:
   - id: recent-posts
@@ -42,25 +22,69 @@ listing:
       - "title asc"
 ---
 
-:::{#hero-heading}
+## Group Advisors
 
-Brief bio paragraph about yourself. Describe your research interests, current position, and academic background.
+::: {.grid}
 
-## Research Interests
-- Multivariate Statistics
-- Applications of Machine learning and AI in epidemiology, agritech
-- [Your Research Area 3]
+::: {.g-col-12 .g-col-md-6}
 
-## Experience
+:::: {.text-center}
+![](files/images/moradi_bgsu_image.png){width="200px" style="border-radius: 50%;"}
 
-- Assistant Professor, Bowling Green State University - Department of Business Analytics, Economics and Information Systems (2025 - Present)
-- [Your Previous Title], [Your Previous University] - [Your Department] ([Start Year] - [End Year])
+### Hossein Moradi Rekabdarkolaee, Ph.D.
 
-## Education
+Assistant Professor\
+Department of Business Analytics, Economics and Information Systems\
+Bowling Green State University
 
-- PhD, Virginia Commonwealth Univeristy
+[{{< fa envelope >}} Email](mailto:hmrekab@bgsu.edu) &nbsp;
+[{{< fa brands github >}} GitHub](https://github.com/hosseinmoradi100){target="_blank"} &nbsp;
+[{{< ai google-scholar >}} Scholar](https://scholar.google.com/citations?user=K95emBkAAAAJ&hl=en){target="_blank"} &nbsp;
+[{{< ai orcid >}} ORCID](https://orcid.org/0000-0003-3449-4953){target="_blank"}
+
+**Research Interests:** Multivariate Statistics, Sufficient Dimension Reduction, Applications of Machine Learning and AI in Epidemiology and AgriTech, Bayesian Clustering
+
+**Education:**
+
+- PhD, Virginia Commonwealth University
 - MSc, [Your University]
 - BSc, [Your University]
+
+::::
+
+:::
+
+<!-- =====================================================
+     SECOND ADVISOR — Remove this entire block to go solo
+     ===================================================== -->
+::: {.g-col-12 .g-col-md-6}
+
+:::: {.text-center}
+![](files/images/pei_bgsu_image.jpg){width="200px" style="border-radius: 50%;"}
+
+### Pei Wang, Ph.D.
+
+Assistant Professor\
+Department of Business Analytics, Economics and Information Systems\
+Bowling Green State University
+
+[{{< fa envelope >}} Email](mailto:peiwang@bgsu.edu) &nbsp;
+[{{< fa brands github >}} GitHub](https://github.com/YOUR-USERNAME){target="_blank"} &nbsp;
+[{{< ai google-scholar >}} Scholar](#){target="_blank"}
+
+**Research Interests:** High-dimensional data analysis, Variable selection, Dimension Reduction, Cognitive data analysis
+
+
+**Education:**
+
+- PhD in Statistics, University of Kentuky, 2016-2021
+- MSc in Statistics, University of Texas El Paso, 2014-2016
+- BSc in Information & Computing Science, Zhejiang University of Technology, 2009-2013
+
+::::
+
+:::
+<!-- ============= END SECOND ADVISOR ============= -->
 
 :::
 

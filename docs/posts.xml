@@ -5,13 +5,13 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>Your Name</title>
+<title>Hossein Moradi Rekabdarkolaee</title>
 <link>https://YOUR-USERNAME.github.io/posts.html</link>
 <atom:link href="https://YOUR-USERNAME.github.io/posts.xml" rel="self" type="application/rss+xml"/>
 <description>Your Website Description</description>
 <image>
 <url>https://YOUR-USERNAME.github.io/files/images/hero-photo.svg</url>
-<title>Your Name</title>
+<title>Hossein Moradi Rekabdarkolaee</title>
 <link>https://YOUR-USERNAME.github.io/posts.html</link>
 </image>
 <generator>quarto-1.8.27</generator>

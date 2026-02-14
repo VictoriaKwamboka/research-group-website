@@ -17,8 +17,15 @@ listing:  #an example of listing external links
 #  filter-ui: true
   contents: 
     - /people/pi.yml  # Use individual files here as you may use each person at different occasions such as events, news.
+    - /people/pi2.yml  
     - /people/phd-student.yml
+    - /people/phd-student-2.yml
+    - /people/phd-student-3.yml
+    - /people/phd-student-4.yml
     - /people/masters-student.yml
+    - /people/masters-student-2.yml
+    - /people/masters-student-3.yml
+    - /people/masters-student-4.yml
     - /people/undergraduate-student.yml
 
 - id: lab-alumni

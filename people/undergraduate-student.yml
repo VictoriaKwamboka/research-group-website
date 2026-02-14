@@ -1,8 +1,8 @@
     - path: "#"
       image: "/files/profiles/profile5.svg"
-      title: "[Student Name]"
-      lastname: "[Last Name]"
+      title: "Tyler"
+      lastname: "Brayden Collier"
       subtitle: "Undergraduate Student"
       categories: [Undergraduate Student]
-      started: "[Year]"
+      started: "[2024]"
       ended: "[Year]"

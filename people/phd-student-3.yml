@@ -1,0 +1,8 @@
+    - path: "#"
+      image: "/files/profiles/profile6.jpg"
+      title: "Millicent"
+      lastname: "Anane Berko"
+      subtitle: "PhD Student"
+      categories: [PhD Student]
+      started: "[2025]"
+      ended: "[Year]"

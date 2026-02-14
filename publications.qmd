@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-description-meta: "List of publications"
+description-meta: "Selected publications"
 title-block-banner: false
 css: custom.css
 ---
@@ -8,9 +8,43 @@ css: custom.css
 <!--Include academic icons or buttons-->
 {{< include /files/includes/_academic.qmd >}}
 
-## Selected Work
+## Selected Works
 
-[Author Last, First Initial], [Author Last, First Initial], & [Author Last, First Initial]. ([Year]). [Paper Title](posts/paper-title/index.qmd). *[Journal Name]*, [Volume]([Issue]), [Pages]. \[[pdf](#)\] \[[code and data](#)\]
+### 2024
+
+Joshi, D.R., Clay, S.A., Sharma, P., **Moradi Rekabdarkolaee, H.**, Kharel, T., Rizzo, D.M., Thapa, R., & Clay, D.E. (2024). Artificial intelligence and satellite-based remote sensing can be used to predict soybean (*Glycine max*) yield. *Agronomy Journal*, 116(3), 917–930. \[[journal](https://doi.org/10.1002/agj2.21473)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21473" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Zhan, Y., **Wang, P.**, Zhan, Y., et al. (2024). Clustering of lifestyle risk factors in relation to suicidal thoughts and behaviors in young adolescents: a cross-national study of 45 low- and middle-income countries. *BMC Global and Public Health*, 2(1), 24. \[[journal](https://doi.org/10.1186/s44263-024-00055-4)\] <span class="__dimensions_badge_embed__" data-doi="10.1186/s44263-024-00055-4" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Yang, L., **Wang, P.**, & Chen, J. (2024). 2dGBH: Two-dimensional group Benjamini–Hochberg procedure for false discovery rate control in two-way multiple testing of genomic data. *Bioinformatics*, 40(2), btae035. \[[journal](https://doi.org/10.1093/bioinformatics/btae035)\] <span class="__dimensions_badge_embed__" data-doi="10.1093/bioinformatics/btae035" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Weng, J., Ke, C., & **Wang, P.** (2024). Sparse Fréchet sufficient dimension reduction via nonconvex optimization. *CPAL*, 39–53. \[[conference](#)\]
+
+### 2023
+
+Subedi, S., Poudel, B., Aslami, P., Fourney, R., **Moradi Rekabdarkolaee, H.**, Tonkoski, R., & Hansen, T.M. (2023). Automated data-driven model extraction and validation of inverter dynamics with grid support function. *e-Prime – Advances in Electrical Engineering, Electronics and Energy*, 6, 100365. \[[journal](https://doi.org/10.1016/j.prime.2023.100365)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.prime.2023.100365" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Zhan, Y., Ruan, X., **Wang, P.**, et al. (2023). Causal effects of modifiable behaviors on prostate cancer in Europeans and East Asians: a comprehensive Mendelian randomization study. *Biology*, 12(5), 673. \[[journal](https://doi.org/10.3390/biology12050673)\] <span class="__dimensions_badge_embed__" data-doi="10.3390/biology12050673" data-style="large_rectangle"></span>
+
+### 2022
+
+Poudel, B., Aslami, P., Aryal, T., Bhujel, N., Rai, A., Rauniyar, M., **Moradi Rekabdarkolaee, H.**, Tamrakar, U., Hansen, T.M., & Tonkoski, R. (2022). Comparative analysis of state and parameter estimation techniques for power system frequency dynamics. *2022 International Symposium on Power Electronics, Electrical Drives, Automation and Motion (SPEEDAM)*, 754–761. \[[conference](https://doi.org/10.1109/SPEEDAM53979.2022.9842272)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/SPEEDAM53979.2022.9842272" data-style="large_rectangle"></span>
+
+### 2020
+
+**Moradi Rekabdarkolaee, H.**, Wang, Q., Naji, Z., & Fuente, M. (2020). New parsimonious multivariate spatial model. *Statistica Sinica*, 30(3), 1583–1604. \[[journal](https://www-jstor-org.ezproxy.bgsu.edu/stable/26968942)\] <span class="__dimensions_badge_embed__" data-doi="10.5705/ss.202017.0455" data-style="large_rectangle"></span>
+
+### 2019
+
+Zadehbagheri, F., Hosseini, E., Bagheri-Hosseinabadi, Z., **Moradi Rekabdarkolaee, H.**, & Sadeghi, I. (2019). Profiling of miRNAs in serum of children with attention-deficit hyperactivity disorder shows significant alterations. *Journal of Psychiatric Research*, 109, 185–192. \[[journal](https://doi.org/10.1016/j.jpsychires.2018.12.013)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.jpsychires.2018.12.013" data-style="large_rectangle"></span>
 
 
 <!--Include social share buttons-->

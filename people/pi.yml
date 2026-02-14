@@ -1,6 +1,6 @@
     - path: "#"
-      image: "/files/profiles/profile7.svg"
-      title: "[PI Name]"
-      lastname: "[Last Name]"
-      subtitle: "Principal Investigator"
-      categories: [Director]
+      image: "/files/images/moradi_bgsu_image.png"
+      title: "Hossein"
+      lastname: "Moradi Rekabdarkolaee"
+      subtitle: "Faculty"
+      categories: [Advisor]
