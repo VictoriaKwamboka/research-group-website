@@ -1,24 +1,23 @@
 ---
 title: "Contact"
-description-meta: "Reach out to me with questions and comments"
+description-meta: "Reach out with questions and comments"
 title-block-banner: false
 ---
 
 <center>
 
-**Quarto Academic**
+**Hossein Moradi Rekabdarkolaee**
 
-School
+Department of Business Analytics, Economics and Information Systems
 
-College
+Bowling Green State University
 
-University
+[Your University]
 
-Address: 
+Address: [Your Address]
 
-Phone: 
+Phone: [Your Phone]
 
-E-mail: 
-
+E-mail: [your-email@university.edu](mailto:your-email@university.edu)
 
 </center>

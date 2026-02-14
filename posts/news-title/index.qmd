@@ -1,18 +1,16 @@
 ---
-title: "News item"
-description: "About new item"
-author: "News"
-date: "2024-06-24"
+title: "[News Title]"
+description: "[About this news item]"
+author: "[Your Name]"
+date: "[YYYY-MM-DD]"
 categories: [news]
-image: "/files/images/placeholder3.JPG"
-#css: /custom.css
-#draft: true
+image: "/files/images/placeholder3.svg"
 ---
 
 
 ## Summary
 
-About the news
+[Description of the news item.]
 
 <!--Include social share buttons-->
 

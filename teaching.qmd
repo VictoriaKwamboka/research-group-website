@@ -1,67 +1,65 @@
 ---
 title: "Teaching"
-subtitle: "I teach."
+subtitle: "Courses I teach"
 title-block-banner: false
 ---
 
 
-## Regression Analysis
+## [Course 1 Name]
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder1.jpg)
+![](files/images/placeholder1.svg)
 
 :::
 
 ::: {.g-col-12 .g-col-md-10}
 
-[Fall 2024](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
+[Semester Year](#), &nbsp; [Semester Year](#)
 
-Class 1 introduction.
-
-:::
+[Brief course description.]
 
 :::
 
+:::
 
-## Business Analytics
+
+## [Course 2 Name]
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder2.JPG)
+![](files/images/placeholder2.svg)
 
 :::
 
 ::: {.g-col-12 .g-col-md-10}
 
-[Spring 2025](https://www.google.com), &nbsp; [Fall 2023](https://www.google.com)
+[Semester Year](#), &nbsp; [Semester Year](#)
 
-Class 2 introduction.
-
-:::
+[Brief course description.]
 
 :::
 
+:::
 
-## Class 3
+
+## [Course 3 Name]
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder3.JPG)
+![](files/images/placeholder3.svg)
 
 :::
 
 ::: {.g-col-12 .g-col-md-10}
 
-[Spring 2025](https://www.google.com), &nbsp; [Spring 2024](https://www.google.com)
+[Semester Year](#), &nbsp; [Semester Year](#)
 
-Class 3 introduction. 
-
-:::
+[Brief course description.]
 
 :::
 
-
+:::

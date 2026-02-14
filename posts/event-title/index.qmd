@@ -1,16 +1,15 @@
 ---
-title: "Event item"
-description: "About Event item."
-author: "Event"
-date: "2024-09-03"
+title: "[Event Title]"
+description: "[About this event.]"
+author: "[Your Name]"
+date: "[YYYY-MM-DD]"
 categories: [event, presentation]
-image: "/files/images/placeholder2.JPG"
-#css: /custom.css
-#draft: true
+image: "/files/images/placeholder2.svg"
 ---
 
-[![](/files/images/placeholder2.JPG){width="90%"}](https://drganghe.github.io/quarto-academic-website-template/)
+![](/files/images/placeholder2.svg){width="90%"}
 
+[Description of the event.]
 
 <!--Include social share buttons-->
 

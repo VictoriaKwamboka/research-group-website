@@ -1,10 +1,8 @@
-    - path: https://drganghe.github.io/quarto-academic-website-template
-      image: "/files/profiles/profile3.JPG"
-      title: "Student B"
-      lastname: "B"
-#      author: 
+    - path: "#"
+      image: "/files/profiles/profile3.svg"
+      title: "[Student Name]"
+      lastname: "[Last Name]"
       subtitle: "Masters Student"
-#      date: "2024-03-12"
-      categories: [Masters Student] 
-      started: "2024"
-      ended: "2025"
+      categories: [Masters Student]
+      started: "[Year]"
+      ended: "[Year]"

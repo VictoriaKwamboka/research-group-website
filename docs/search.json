@@ -4,7 +4,7 @@
     "href": "posts.html",
     "title": "What’s New & Updated",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\n\n\n\nnews\n\n\n\nExamples and tips for Quarto Academic Website\n\n\n\n\n\nOct 15, 2024\n\n\nDr. Gang He\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\nAbout Event item.\n\n\n\n\n\nSep 3, 2024\n\n\nEvent\n\n\n\n\n\n\n\n\n\n\n\n\nNews item\n\n\n\n\n\n\nnews\n\n\n\nAbout new item\n\n\n\n\n\nJun 24, 2024\n\n\nNews\n\n\n\n\n\n\n\n\n\n\n\n\nCan quantum-mechanical description of physical reality be considered complete?\n\n\nPhysical Review\n\n\n\npaper\n\n\n\nOne is thus led to conclude that the description of reality as given by a wave function is not complete.\n\n\n\n\n\nMay 15, 1935\n\n\nAlbert Einstein, Boris Podolsky, Nathan Rosen\n\n\n\n\n\nNo matching items"
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\n[Your Paper Title]\n\n\n[Journal Name]\n\n\n\npaper\n\n\n\n[Brief description of the paper]\n\n\n\n\n\nInvalid Date\n\n\n[Author 1], [Author 2]\n\n\n\n\n\n\n\n\n\n\n\n\n[Event Title]\n\n\n\n\n\n\nevent\n\npresentation\n\n\n\n[About this event.]\n\n\n\n\n\nInvalid Date\n\n\n[Your Name]\n\n\n\n\n\n\n\n\n\n\n\n\n[News Title]\n\n\n\n\n\n\nnews\n\n\n\n[About this news item]\n\n\n\n\n\nInvalid Date\n\n\n[Your Name]\n\n\n\n\n\n\n\n\n\n\n\n\n[External Post Title]\n\n\n\n\n\n\nnews\n\n\n\n[Brief description of the linked post]\n\n\n\n\n\nInvalid Date\n\n\n[Your Name]\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "publications.html",
@@ -18,7 +18,7 @@
     "href": "publications.html#selected-work",
     "title": "Publications",
     "section": "Selected Work",
-    "text": "Selected Work\nEinstein, A., Podolsky, B., & Rosen, N. (1935). Can quantum-mechanical description of physical reality be considered complete?. Physical review, 47(10), 777. [pdf] [code and data]   \n\n\n\n\n\n\nEinstein, A. (1965). Concerning an heuristic point of view toward the emission and transformation of light. American Journal of Physics, 33(5), 367. [pdf]"
+    "text": "Selected Work\n[Author Last, First Initial], [Author Last, First Initial], & [Author Last, First Initial]. ([Year]). Paper Title. [Journal Name], Volume, [Pages]. [pdf] [code and data]"
   },
   {
     "objectID": "projects.html",
@@ -30,28 +30,28 @@
   {
     "objectID": "posts/news-title/index.html",
     "href": "posts/news-title/index.html",
-    "title": "News item",
+    "title": "[News Title]",
     "section": "",
-    "text": "About the news"
+    "text": "[Description of the news item.]"
   },
   {
     "objectID": "posts/news-title/index.html#summary",
     "href": "posts/news-title/index.html#summary",
-    "title": "News item",
+    "title": "[News Title]",
     "section": "",
-    "text": "About the news"
+    "text": "[Description of the news item.]"
   },
   {
     "objectID": "posts/paper-title/index.html#abstract",
     "href": "posts/paper-title/index.html#abstract",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "title": "[Your Paper Title]",
     "section": "Abstract",
-    "text": "Abstract\nIn a complete theory there is an element corresponding to each element of reality. A sufficient condition for the reality of a physical quantity is the possibility of predicting it with certainty, without disturbing the system. In quantum mechanics in the case of two physical quantities described by non-commuting operators, the knowledge of one precludes the knowledge of the other. Then either (1) the description of reality given by the wave function in quantum mechanics is not complete or (2) these two quantities cannot have simultaneous reality. Consideration of the problem of making predictions concerning a system on the basis of measurements made on another system that had previously interacted with it leads to the result that if (1) is false then (2) is also false. One is thus led to conclude that the description of reality as given by a wave function is not complete."
+    "text": "Abstract\n[Your paper abstract goes here.]"
   },
   {
     "objectID": "posts/paper-title/index.html#links",
     "href": "posts/paper-title/index.html#links",
-    "title": "Can quantum-mechanical description of physical reality be considered complete?",
+    "title": "[Your Paper Title]",
     "section": "Links",
     "text": "Links\nPublished paper"
   },
@@ -60,7 +60,7 @@
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Fall 2024,   Fall 2023\nClass 1 introduction."
+    "text": "Semester Year,   Semester Year\n[Brief course description.]"
   },
   {
     "objectID": "teaching.html#class-1",
@@ -88,62 +88,90 @@
     "href": "contact.html",
     "title": "Contact",
     "section": "",
-    "text": "Quarto Academic\nSchool\nCollege\nUniversity\nAddress:\nPhone:\nE-mail:"
+    "text": "Hossein Moradi Rekabdarkolaee\nDepartment of Business Analytics, Economics and Information Systems\nBowling Green State University\n[Your University]\nAddress: [Your Address]\nPhone: [Your Phone]\nE-mail: your-email at university dot edu"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Hossein Moradi Rekabdarkolaee, Ph.D.",
     "section": "",
-    "text": "Github\n  \n  \n    \n     E-mail\n  \n  \n      ORCID\n  \n  \n      Web of Science\n  \n  \n      Google Scholar\n  \n\n  \n  \nI’m a Quarto Academeic Website Template adapted by Dr. Gang He.\nI’m a template that you can fork to build your own website with easy adaptation and deployment.\n\nStar this repository to bookmark it for future reference.\n\nFork this repository and rename it to YourGitHubUserName.github.io.\n\nUpdate the _quarto.yml file to configure your site’s basic settings.\n\nAdd or edit content in the following files and folders:\n\n/posts/ – posts about publications, news, events\n\nteaching.qmd – teaching information\n\nprojects.yml – research or other projects\n\npeople.qmd and /people/ – team or collaborators\n\n/files/ - profiles, images, pdfs, and includes\n\nRender and preview your site locally.\n\nPublish your site using GitHub Pages (make sure configuring your GitHub repository to publish from the docs directory, not the root folder).\nRefine and polish your content and design as needed.\n\n✅ Enjoy your new website!\n\n\n\n\nDimension Reduction\nFunctional Data Analysis\nApplications in Environmental Health Data\n\n\n\n\n\nAssociate Professor, Bowling Green State Univerisity - Department of Business Analytics, Economics and Information Systems (2025 - Present)\nAssistant Professor, South Dakota State Univerisity - Department of Mathematics and Statistics (2017 - 2025)\n\n\n\n\n\nPhD, Virginia Commononmwealth University\nMsc,\nBsc,"
+    "text": "Github\n  \n  \n    \n     E-mail\n  \n  \n      ORCID\n  \n  \n      Google Scholar\n  \n\n  \n  \nBrief bio paragraph about yourself. Describe your research interests, current position, and academic background.\n\n\n\nMultivariate Statistics\nApplications of Machine learning and AI in epidemiology, agritech\n[Your Research Area 3]\n\n\n\n\n\nAssistant Professor, Bowling Green State University - Department of Business Analytics, Economics and Information Systems (2025 - Present)\n[Your Previous Title], [Your Previous University] - [Your Department] ([Start Year] - [End Year])\n\n\n\n\n\nPhD, Virginia Commonwealth Univeristy\nMSc, [Your University]\nBSc, [Your University]"
   },
   {
     "objectID": "index.html#experience",
     "href": "index.html#experience",
     "title": "Hossein Moradi Rekabdarkolaee, Ph.D.",
     "section": "",
-    "text": "Associate Professor, Bowling Green State Univerisity - Department of Business Analytics, Economics and Information Systems (2025 - Present)\nAssistant Professor, South Dakota State Univerisity - Department of Mathematics and Statistics (2017 - 2025)"
+    "text": "Assistant Professor, Bowling Green State University - Department of Business Analytics, Economics and Information Systems (2025 - Present)\n[Your Previous Title], [Your Previous University] - [Your Department] ([Start Year] - [End Year])"
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Hossein Moradi Rekabdarkolaee, Ph.D.",
     "section": "",
-    "text": "PhD, Virginia Commononmwealth University\nMsc,\nBsc,"
+    "text": "PhD, Virginia Commonwealth Univeristy\nMSc, [Your University]\nBSc, [Your University]"
   },
   {
     "objectID": "index.html#recent-posts",
     "href": "index.html#recent-posts",
     "title": "Hossein Moradi Rekabdarkolaee, Ph.D.",
     "section": "Recent Posts",
-    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\nQuarto Academic Website Examples and Tips\n\n\n\nOct 15, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent item\n\n\n\nSep 3, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nNews item\n\n\n\nJun 24, 2024\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
+    "text": "Recent Posts\nCheck out the latest  Papers ,  News ,  Events , and  More »\n\n\n\n\n\n\n\n\n\n\n[Event Title]\n\n\n\nInvalid Date\n\n\n\n\n\n\n\n\n\n\n\n\n\n[External Post Title]\n\n\n\nInvalid Date\n\n\n\n\n\n\n\n\n\n\n\n\n\n[News Title]\n\n\n\nInvalid Date\n\n\n\n\n\n\nNo matching items\n\n\nAll Posts »"
   },
   {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
     "section": "",
-    "text": "PhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPI\n\n\n\n\n\nNo matching items"
+    "text": "Principal Investigator\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#team",
     "href": "people.html#team",
     "title": "People",
     "section": "",
-    "text": "PhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPI\n\n\n\n\n\nNo matching items"
+    "text": "Principal Investigator\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nMasters Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Student\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "people.html#alumni",
     "href": "people.html#alumni",
     "title": "People",
     "section": "Alumni",
-    "text": "Alumni\n\n\n   \n    \n    \n      Order By\n      Default\n      \n      \n      \n        Name\n      \n      \n        Role\n      \n      \n        Started\n      \n      \n        Ended\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n \n\n\n\nName\n\n\n\nRole\n\n\n\nStarted\n\n\n\nEnded\n\n\n\n\n\n\n\n\n\n\n\nAlumni A\n\n\nPhD Alumni\n\n\n2024\n\n\n2025\n\n\n\n\n\n\n\n\n\nAlumni B\n\n\nMasters Alumni\n\n\n2024\n\n\n2025\n\n\n\n\n\n\n\n\n\nAlumni C\n\n\nUndergraduate Alumni\n\n\n2024\n\n\n2025\n\n\n\n\n\n\nNo matching items"
+    "text": "Alumni\n\n\n   \n    \n    \n      Order By\n      Default\n      \n      \n      \n        Name\n      \n      \n        Role\n      \n      \n        Started\n      \n      \n        Ended\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n \n\n\n\nName\n\n\n\nRole\n\n\n\nStarted\n\n\n\nEnded\n\n\n\n\n\n\n\n\n\n\n\n[Alumni Name]\n\n\nPhD Alumni\n\n\n[Year]\n\n\n[Year]\n\n\n\n\n\n\n\n\n\n[Alumni Name]\n\n\nMasters Alumni\n\n\n[Year]\n\n\n[Year]\n\n\n\n\n\n\n\n\n\n[Alumni Name]\n\n\nUndergraduate Alumni\n\n\n[Year]\n\n\n[Year]\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html#research-interests",
     "href": "index.html#research-interests",
     "title": "Hossein Moradi Rekabdarkolaee, Ph.D.",
     "section": "",
-    "text": "Dimension Reduction\nFunctional Data Analysis\nApplications in Environmental Health Data"
+    "text": "Multivariate Statistics\nApplications of Machine learning and AI in epidemiology, agritech\n[Your Research Area 3]"
+  },
+  {
+    "objectID": "posts/event-title/index.html",
+    "href": "posts/event-title/index.html",
+    "title": "[Event Title]",
+    "section": "",
+    "text": "[Description of the event.]"
+  },
+  {
+    "objectID": "teaching.html#course-1-name",
+    "href": "teaching.html#course-1-name",
+    "title": "Teaching",
+    "section": "",
+    "text": "Semester Year,   Semester Year\n[Brief course description.]"
+  },
+  {
+    "objectID": "teaching.html#course-2-name",
+    "href": "teaching.html#course-2-name",
+    "title": "Teaching",
+    "section": "[Course 2 Name]",
+    "text": "[Course 2 Name]\n\n\n\n\n\nSemester Year,   Semester Year\n[Brief course description.]"
+  },
+  {
+    "objectID": "teaching.html#course-3-name",
+    "href": "teaching.html#course-3-name",
+    "title": "Teaching",
+    "section": "[Course 3 Name]",
+    "text": "[Course 3 Name]\n\n\n\n\n\nSemester Year,   Semester Year\n[Brief course description.]"
   }
 ]
