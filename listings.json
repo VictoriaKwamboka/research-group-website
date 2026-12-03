@@ -1,25 +1,49 @@
 [
   {
-    "listing": "/index.html",
-    "items": [
-      "/people/current/henrietta-adei-kotey/index.html",
-      "/people/current/ismail-adigun-olayemi/index.html",
-      "/people/current/jesto-peter/index.html",
-      "/people/current/leakey-omolo/index.html",
-      "/people/current/michael-kojo-abalo/index.html",
-      "/people/current/victoria-kwamboka/index.html"
-    ]
-  },
-  {
     "listing": "/people.html",
     "items": [
       "/people/current/henrietta-adei-kotey/index.html",
       "/people/current/ismail-adigun-olayemi/index.html",
       "/people/current/jesto-peter/index.html",
       "/people/current/leakey-omolo/index.html",
+      "/people/current/likhith-mahankali/index.html",
       "/people/current/michael-kojo-abalo/index.html",
       "/people/current/victoria-kwamboka/index.html",
-      "/people/alumni/prince-agyapong/index.html"
+      "/people/alumni/kamal-albousafi/index.html",
+      "/people/alumni/emma-brookman/index.html",
+      "/people/alumni/eleanor-cain/index.html",
+      "/people/alumni/benjamin-cox/index.html",
+      "/people/alumni/benjamin-honner/index.html",
+      "/people/alumni/edwin-mutimba/index.html",
+      "/people/alumni/mary-row/index.html",
+      "/people/alumni/prince-agyapong/index.html",
+      "/people/alumni/yoonah-an/index.html",
+      "/people/alumni/annika-spors/index.html",
+      "/people/alumni/bryce-dangler/index.html",
+      "/people/alumni/clarissa-giefer/index.html",
+      "/people/alumni/matthew-halberg/index.html",
+      "/people/alumni/jordan-huitink/index.html",
+      "/people/alumni/titus-roesler/index.html",
+      "/people/alumni/richard-fischer/index.html",
+      "/people/alumni/trevor-glynn/index.html",
+      "/people/alumni/stephanie-liebl/index.html",
+      "/people/alumni/tjaden-wright/index.html",
+      "/people/alumni/anya-zarembski/index.html",
+      "/people/alumni/paul-may/index.html",
+      "/people/alumni/mahzabin-khan/index.html",
+      "/people/alumni/shahrukh-khan/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/people/current/henrietta-adei-kotey/index.html",
+      "/people/current/ismail-adigun-olayemi/index.html",
+      "/people/current/jesto-peter/index.html",
+      "/people/current/leakey-omolo/index.html",
+      "/people/current/likhith-mahankali/index.html",
+      "/people/current/michael-kojo-abalo/index.html",
+      "/people/current/victoria-kwamboka/index.html"
     ]
   }
 ]
