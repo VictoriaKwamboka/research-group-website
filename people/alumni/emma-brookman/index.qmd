@@ -1,0 +1,36 @@
+---
+title: "Emma Brookman"
+subtitle: "Master's Student"
+lastname: "Brookman"
+started: ""
+ended: "2025"
+position: "PhD student in Statistics, South Dakota State University"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/emma-glackin-78a664104/
+---
+
+## Current position
+
+**PhD student in Statistics**, South Dakota State University.
+
+## Education
+
+- **MS**, South Dakota State University (2025)
+
+## Work with the group
+
+Her master's research studied how water pollution and other environmental exposures are associated with preterm births and subsequent birth defects.
+
+## Presentations with the group
+
+- **Brookman, E.**, & **Moradi Rekabdarkolaee, H.** (2025). Association between environmental risk factors and preterm birth defects. *Joint Statistical Meetings*, Nashville, Tennessee.
+- **Brookman, E.**, & **Moradi Rekabdarkolaee, H.** (2025). Association between water pollution and other environmental factor exposures with preterm births and potential subsequent birth defects. Poster, *SDSU Data Science Symposium*. \[[abstract](https://openprairie.sdstate.edu/datascience_symposium/2025/posters/7)\]

@@ -1,0 +1,36 @@
+---
+title: "Jordan Huitink"
+subtitle: "Master's Student"
+lastname: "Huitink"
+started: "2021"
+ended: "2023"
+position: "Data Engineer, Versova"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jordanhuitink/
+---
+
+Co-advised with Dr. Matthew Biesecker.
+
+## Current position
+
+**Data Engineer**, Versova (2025–present).
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2023)
+- **BS in Mathematics** and **BS in Data Science**, South Dakota State University (2022)
+
+## Previous roles and internships
+
+- **Process Optimization Specialist**, Versova (2024–2025)
+- **Graduate Teaching Assistant**, South Dakota State University (2022–2023)
+- **Statistician Intern**, CAPITAL Services, Sioux Falls (Summer 2022)

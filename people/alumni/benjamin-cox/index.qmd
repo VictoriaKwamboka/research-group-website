@@ -1,0 +1,35 @@
+---
+title: "Benjamin Cox"
+subtitle: "Undergraduate Researcher"
+lastname: "Cox"
+started: "2025"
+ended: "2025"
+position: "MPH student, University of Minnesota"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/btcox/
+---
+
+## Current position
+
+**MPH student in Public Health Data Science**, University of Minnesota School of Public Health (2025–present), where he is also a graduate research assistant.
+
+## Education
+
+- **BS in Data Science and Mathematics**, South Dakota State University (2025)
+
+## Work with the group
+
+In spring 2025 he studied the impact of agricultural pesticides on cancer incidence in the Midwest. The project won the 2025 Schultz-Werth Award for undergraduate research and became a journal article.
+
+## Publications with the group
+
+- **Cox, B.**, Varilek, B. M., Mehan, S., & **Moradi Rekabdarkolaee, H.** (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. *Discover Public Health*, 23(1), 1805. \[[journal](https://doi.org/10.1186/s12982-026-03154-9)\]

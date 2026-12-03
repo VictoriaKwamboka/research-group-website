@@ -1,0 +1,37 @@
+---
+title: "Bryce Dangler"
+subtitle: "Master's Student"
+lastname: "Dangler"
+started: "2022"
+ended: "2023"
+position: "Marketing Insight Analyst, First PREMIER Bank/PREMIER Bankcard"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/bryce-dangler-3a72a5235/
+---
+
+Co-advised with Dr. Matthew Biesecker.
+
+## Current position
+
+**Marketing Insight Analyst**, First PREMIER Bank/PREMIER Bankcard, Sioux Falls, South Dakota (2026–present).
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2023)
+- **BS in Mathematics and Data Science**, South Dakota State University (2022)
+
+## Previous roles and internships
+
+- **Data Analyst II, Card Services**, First PREMIER Bank/PREMIER Bankcard (2024–2025)
+- **Data Analyst, Card Services**, First PREMIER Bank/PREMIER Bankcard (2023–2024)
+- **Graduate Teaching Assistant**, South Dakota State University (2022–2023)
+- **Data Analytics Intern**, First PREMIER Bank/PREMIER Bankcard (Summer 2022)

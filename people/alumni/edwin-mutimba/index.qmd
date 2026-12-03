@@ -1,0 +1,43 @@
+---
+title: "Edwin Mutimba"
+subtitle: "Master's Student"
+lastname: "Mutimba"
+started: "2023"
+ended: "2025"
+position: "Research Assistant, Portland State University"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/edwin-mutimba-2840b6168/
+---
+
+## Current position
+
+**Research Assistant**, Portland State University (2026–present), where he builds reproducible statistical modeling and analysis pipelines in R and Python.
+
+## Education
+
+- **MS in Data Science**, Portland State University (2026)
+- **MS in Statistics**, South Dakota State University (2025)
+- **Data Science certificate**, Moringa School (2021)
+- **BS in Statistics**, University of Embu (2019)
+
+## Work with the group
+
+His master's thesis modeled the Area Deprivation Index with non-Gaussian fixed rank kriging, a spatial method for mapping neighborhood disadvantage.
+
+## Previous roles
+
+- **Data Scientist (intern)**, Handshake (2025–2026)
+- **Graduate Teaching Assistant**, South Dakota State University (2023–2025)
+
+## Publications with the group
+
+- **Mutimba, E. K.** (2025). *Modeling Area Deprivation Index Using Non-Gaussian Fixed Rank Kriging*. MS thesis, South Dakota State University. \[[thesis](https://openprairie.sdstate.edu/etd2/1522)\]

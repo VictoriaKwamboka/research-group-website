@@ -1,0 +1,39 @@
+---
+title: "Paul May"
+subtitle: "PhD Student"
+lastname: "May"
+started: ""
+ended: "2021"
+position: "Assistant Professor, South Dakota School of Mines and Technology"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: globe
+      text: Faculty page
+      href: https://www.sdsmt.edu/about/directory/may_paul.html
+---
+
+## Current position
+
+**Assistant Professor**, Department of Electrical Engineering and Computer Science, South Dakota School of Mines and Technology, where he also advises in the Data Science and Engineering PhD program. From 2021 to 2023 he was a postdoctoral researcher with the Global Ecosystem Dynamics Investigation at the University of Maryland, College Park.
+
+## Education
+
+- **PhD in Computational Science and Statistics**, South Dakota State University (2021)
+- **MS**, University of South Dakota
+- **BS**, South Dakota State University
+
+## Work with the group
+
+His dissertation developed dimension reduction methods for spatial regression, including envelope models for spatially correlated responses and predictors, and covariance approximations that make large spatial models computationally feasible.
+
+## Publications with the group
+
+- **May, P.**, & **Moradi Rekabdarkolaee, H.** (2024). Dimension reduction for spatial regression: Spatial predictor envelope. *Spatial Statistics*, 61, 100838. \[[journal](https://doi.org/10.1016/j.spasta.2024.100838)\]
+- **May, P.**, Biesecker, M., & **Moradi Rekabdarkolaee, H.** (2022). Response envelopes for linear coregionalization models. *Journal of Multivariate Analysis*, 192, 105015. \[[journal](https://doi.org/10.1016/j.jmva.2022.105015)\]
+- **May, P.** (2021). *Methods for High-Dimensional Spatial Data: Dimension Reduction and Covariance Approximation*. PhD dissertation, South Dakota State University. \[[dissertation](https://openprairie.sdstate.edu/etd2/223)\]

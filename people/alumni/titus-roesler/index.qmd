@@ -1,0 +1,18 @@
+---
+title: "Titus Roesler"
+subtitle: "Undergraduate Researcher"
+lastname: "Roesler"
+started: "2023"
+ended: "2023"
+position: ""
+toc: false
+page-navigation: false
+about:
+  template: trestles
+---
+
+Co-advised with Dr. Timothy Hansen.
+
+## Work with the group
+
+In summer 2023, funded by the NSF REU program, he modeled electrical consumption with functional data analysis and grid simulation.

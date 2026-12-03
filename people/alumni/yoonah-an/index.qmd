@@ -1,0 +1,28 @@
+---
+title: "Yoonah An"
+subtitle: "Undergraduate Researcher"
+lastname: "An"
+started: "2024"
+ended: "2024"
+position: "Graduate Teaching Assistant, South Dakota State University"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/yoonah-an/
+---
+
+## Education
+
+- **MS in Data Science**, South Dakota State University (2025)
+- **BS in Data Science**, South Dakota State University (2024), minors in Statistics and Computer Science
+
+## Work with the group
+
+In fall 2024 she worked on predictive modeling with high-dimensional genomic data through variable screening.

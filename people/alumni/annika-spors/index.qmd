@@ -1,0 +1,44 @@
+---
+title: "Annika Spors"
+subtitle: "Master's Student"
+lastname: "Spors"
+started: "2023"
+ended: "2024"
+position: "Data Scientist, CAPITAL Services"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/annikaspors/
+---
+
+## Current position
+
+**Data Scientist**, CAPITAL Services, Sioux Falls, South Dakota (2024–present).
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2024)
+- **BS in Mathematics and Data Science**, South Dakota State University (2023), minors in Accounting and Statistics
+
+## Work with the group
+
+She estimated Area Deprivation Index rankings for South Dakota with a spatiotemporal change of support method, work published in *Statistics and Public Policy*.
+
+## Previous roles and internships
+
+- **Graduate Research Assistant**, South Dakota State University (2023–2024)
+- **Data Science Intern**, Great West Casualty Company (2023)
+- **Financial Functional Analyst Intern**, Schwan's Company (2022)
+- **Undergraduate Research Assistant**, South Dakota State University (2022)
+
+## Publications with the group
+
+- **Spors, A.**, Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & **Moradi Rekabdarkolaee, H.** (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. *Statistics and Public Policy*, 13(1), 2704953. \[[journal](https://doi.org/10.1080/2330443x.2026.2704953)\]
+- **Spors, A.**, & **Moradi Rekabdarkolaee, H.** (2024). Spatio-temporal change of support applied to South Dakota Area Deprivation Index rankings. Poster, *SDSU Data Science Symposium*. \[[abstract](https://openprairie.sdstate.edu/datascience_symposium/2024/posters/8)\]

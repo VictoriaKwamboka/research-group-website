@@ -1,0 +1,32 @@
+---
+title: "Mahzabin Khan"
+subtitle: "Master's Student"
+lastname: "Khan"
+started: "2018"
+ended: "2020"
+position: "Data Scientist, General Mills"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mahzabin-khan-7a7207119/
+---
+
+## Current position
+
+**Data Scientist**, General Mills, Minneapolis, Minnesota (2022–present).
+
+## Education
+
+- **MS in Data Science**, South Dakota State University (2020)
+- **Bachelor's degree in Statistics and Data Science**, Winona State University (2017)
+
+## Previous roles
+
+- **Data Science Consultant**, DataDrive (2020–2022)
+- **Data Analyst**, Office of Institutional Research and Assessment, South Dakota State University (2019–2020)
+- **Graduate Research Assistant**, South Dakota State University (2019–2020)
+- **Graduate Teaching Assistant**, South Dakota State University (2018–2020)

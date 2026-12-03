@@ -1,0 +1,31 @@
+---
+title: "Anya Zarembski"
+subtitle: "Undergraduate Researcher"
+lastname: "Zarembski"
+started: "2022"
+ended: "2022"
+position: "Technical Services, Epic"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/anya-zarembski/
+---
+
+## Current position
+
+**Technical Services**, Epic, Madison, Wisconsin (2024–present), supporting reporting infrastructure at healthcare organizations.
+
+## Education
+
+- **BS in Data Analytics and Mathematics**, Drake University (2023), magna cum laude
+
+## Work with the group
+
+In summer 2022, funded by the NSF REU program, she built Bayesian multivariate regression models of chemical soil characteristics from remote sensing data.

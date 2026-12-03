@@ -1,0 +1,34 @@
+---
+title: "Shahrukh Khan"
+subtitle: "Master's Student"
+lastname: "Khan"
+started: "2018"
+ended: "2020"
+position: "Lead Data Scientist, Clinician Nexus"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/shahrukhakhan/
+---
+
+## Current position
+
+**Lead Data Scientist**, Clinician Nexus (2025–present).
+
+## Education
+
+- **MS in Data Science and Statistics**, South Dakota State University (2020)
+- **BS in Data Science** and **BA in Economics**, Winona State University (2016)
+
+## Previous roles
+
+- **Senior Data Scientist**, Clinician Nexus (2023–2025)
+- **Data Scientist Consultant**, DataDrive, St. Louis Park, Minnesota (2020–2022)
+- **Data Scientist**, Polaris Inc. (2020)

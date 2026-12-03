@@ -1,0 +1,28 @@
+---
+title: "Matthew Halberg"
+subtitle: "Undergraduate Researcher"
+lastname: "Halberg"
+started: "2023"
+ended: "2023"
+position: "Graduate student, South Dakota State University"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/matthew-halberg-8b9880293/
+---
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2024–present)
+- **BS in Mathematics** and **BS in Data Science**, South Dakota State University (2025)
+
+## Work with the group
+
+He worked with the group in spring 2023, funded by SDSU's Future Innovators of America Undergraduate Research Fellowship.

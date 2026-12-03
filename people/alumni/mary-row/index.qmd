@@ -1,0 +1,29 @@
+---
+title: "Mary Row"
+subtitle: "Master's Student"
+lastname: "Row"
+started: "2023"
+ended: "2025"
+position: "Research Data Analyst, Avera"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+---
+
+## Current position
+
+**Research Data Analyst**, Avera.
+
+## Education
+
+- **MS**, South Dakota State University (December 2025)
+
+## Work with the group
+
+Mary joined the group as an NSF REU undergraduate researcher in summer 2023, working on a Bayesian spatial change of support model to predict crop yield from satellite data. Her master's research, with Dr. Semhar Michael, addressed missing data in social determinants of health through imputation and translation.
+
+## Presentations with the group
+
+- **Row, M.**, Michael, S., & **Moradi Rekabdarkolaee, H.** (2025). Addressing missing data in social determinants of health: imputation and translation. Poster, *Joint Statistical Meetings*, Nashville, Tennessee, and *SDSU Data Science Symposium*. \[[abstract](https://openprairie.sdstate.edu/datascience_symposium/2025/posters/30)\]
+- **Row, M.**, Kimn, J.-H., & **Moradi Rekabdarkolaee, H.** (2024). Predicting crop yield using remote sensing data. Poster, *SDSU Data Science Symposium*. \[[abstract](https://openprairie.sdstate.edu/datascience_symposium/2024/posters/7)\]

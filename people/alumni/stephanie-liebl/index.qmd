@@ -1,0 +1,36 @@
+---
+title: "Stephanie Liebl"
+subtitle: "Master's Student"
+lastname: "Liebl"
+started: "2021"
+ended: "2022"
+position: "Data Science Senior Analyst, Securian Financial"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/stephanie-liebl-4725971b6/
+---
+
+## Current position
+
+**Data Science Senior Analyst**, Securian Financial, Saint Paul, Minnesota (2022–present).
+
+## Education
+
+- **MS in Mathematics**, statistics specialization, South Dakota State University (2022)
+- **BS in Mathematics and Data Science**, South Dakota State University (2021)
+
+## Work with the group
+
+As a graduate research assistant (2021–2022), she used deep neural networks to analyze precision agriculture data for her master's thesis.
+
+## Publications with the group
+
+- **Liebl, S.** (2022). *Using Deep Neural Networks to Analyze Precision Agriculture Data*. MS thesis, South Dakota State University. \[[thesis](https://openprairie.sdstate.edu/etd2/434)\]

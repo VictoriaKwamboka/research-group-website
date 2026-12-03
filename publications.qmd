@@ -25,11 +25,11 @@ css: custom.css
 
 <center><hr style="width:50%"></center>
 
-Giefer, C., Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\] <span class="__dimensions_badge_embed__" data-doi="10.1007/s40065-025-00505-3" data-style="large_rectangle"></span>
+**Giefer, C.**, Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\] <span class="__dimensions_badge_embed__" data-doi="10.1007/s40065-025-00505-3" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
-Cox, B., Varilek, B. M., Mehan, S., & **Moradi Rekabdarkolaee, H.** (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. *Discover Public Health*, 23(1), 1805. \[[journal](https://doi.org/10.1186/s12982-026-03154-9)\] <span class="__dimensions_badge_embed__" data-doi="10.1186/s12982-026-03154-9" data-style="large_rectangle"></span>
+**Cox, B.**, Varilek, B. M., Mehan, S., & **Moradi Rekabdarkolaee, H.** (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. *Discover Public Health*, 23(1), 1805. \[[journal](https://doi.org/10.1186/s12982-026-03154-9)\] <span class="__dimensions_badge_embed__" data-doi="10.1186/s12982-026-03154-9" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
@@ -45,7 +45,7 @@ Lamichhane, M., Mehan, S., Mankin, K. R., Trooien, T., Maimaitijiang, M., & **Mo
 
 <center><hr style="width:50%"></center>
 
-Spors, A., Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & **Moradi Rekabdarkolaee, H.** (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. *Statistics and Public Policy*, 13(1), 2704953. \[[journal](https://doi.org/10.1080/2330443x.2026.2704953)\] <span class="__dimensions_badge_embed__" data-doi="10.1080/2330443x.2026.2704953" data-style="large_rectangle"></span>
+**Spors, A.**, Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & **Moradi Rekabdarkolaee, H.** (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. *Statistics and Public Policy*, 13(1), 2704953. \[[journal](https://doi.org/10.1080/2330443x.2026.2704953)\] <span class="__dimensions_badge_embed__" data-doi="10.1080/2330443x.2026.2704953" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
@@ -101,11 +101,11 @@ Nyaupane, S. K., Asiedu, S. T., Suvedi, A., Hansen, T. M., & **Moradi Rekabdarko
 
 ### 2024
 
-May, P., & **Moradi Rekabdarkolaee, H.** (2024). Dimension reduction for spatial regression: Spatial predictor envelope. *Spatial Statistics*, 61, 100838. \[[journal](https://doi.org/10.1016/j.spasta.2024.100838)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.spasta.2024.100838" data-style="large_rectangle"></span>
+**May, P.**, & **Moradi Rekabdarkolaee, H.** (2024). Dimension reduction for spatial regression: Spatial predictor envelope. *Spatial Statistics*, 61, 100838. \[[journal](https://doi.org/10.1016/j.spasta.2024.100838)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.spasta.2024.100838" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
-Fischer, R. J., **Moradi Rekabdarkolaee, H.**, Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. *Agronomy Journal*, 116(6), 2841–2849. \[[journal](https://doi.org/10.1002/agj2.21670)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21670" data-style="large_rectangle"></span>
+**Fischer, R. J.**, **Moradi Rekabdarkolaee, H.**, Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. *Agronomy Journal*, 116(6), 2841–2849. \[[journal](https://doi.org/10.1002/agj2.21670)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21670" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
@@ -121,11 +121,13 @@ Rauniyar, M., Bhujel, N., Aryal, T., Cicilio, P., Tamrakar, U., Fourney, R., **M
 
 ### 2023
 
+**Wright, T.**, Aslami, P., Dentlinger, M. P., Hansen, T. M., Kimn, J.-H., Andrade, F., & **Moradi Rekabdarkolaee, H.** (2023). Nearest-Neighbor Gaussian Process to Downscale Solar Forecasting at the Grid-Edge for Increased Situational Awareness. *2023 North American Power Symposium (NAPS)*, 1–6. \[[paper](https://doi.org/10.1109/naps58826.2023.10318558)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/naps58826.2023.10318558" data-style="large_rectangle"></span>
+
 Subedi, S., Poudel, B., Aslami, P., Fourney, R., **Moradi Rekabdarkolaee, H.**, Tonkoski, R., & Hansen, T. M. (2023). Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function. *e-Prime - Advances in Electrical Engineering, Electronics and Energy*, 6, 100365. \[[journal](https://doi.org/10.1016/j.prime.2023.100365)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.prime.2023.100365" data-style="large_rectangle"></span>
 
 ### 2022
 
-May, P., Biesecker, M., & **Moradi Rekabdarkolaee, H.** (2022). Response envelopes for linear coregionalization models. *Journal of Multivariate Analysis*, 192, 105015. \[[journal](https://doi.org/10.1016/j.jmva.2022.105015)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.jmva.2022.105015" data-style="large_rectangle"></span>
+**May, P.**, Biesecker, M., & **Moradi Rekabdarkolaee, H.** (2022). Response envelopes for linear coregionalization models. *Journal of Multivariate Analysis*, 192, 105015. \[[journal](https://doi.org/10.1016/j.jmva.2022.105015)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.jmva.2022.105015" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 

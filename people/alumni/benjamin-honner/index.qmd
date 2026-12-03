@@ -1,0 +1,32 @@
+---
+title: "Benjamin Honner"
+subtitle: "Master's Student"
+lastname: "Honner"
+started: "2023"
+ended: "2025"
+position: ""
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/benjamin-honner/
+---
+
+## Education
+
+- **MS in Mathematics**, South Dakota State University (2025)
+- **BS in Mathematics** and **BS in Data Science**, South Dakota State University (2023), cum laude
+
+## Previous roles and internships
+
+- **Portfolio Analyst Assistant**, CAPITAL Services, Sioux Falls (2024–2025)
+- **Graduate Research Assistant**, South Dakota State University (2023–2024)
+- **Graduate Teaching Assistant**, South Dakota State University (2023)
+- **MIS Analytics Intern**, First PREMIER Bank/PREMIER Bankcard, Sioux Falls (Summer 2023)
+- **Statistician Intern**, CAPITAL Services

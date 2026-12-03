@@ -1,0 +1,22 @@
+---
+title: "Trevor Glynn"
+subtitle: "Master's Student"
+lastname: "Glynn"
+started: ""
+ended: "2022"
+position: "Data Analyst, First PREMIER Bank"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+---
+
+Co-advised with Dr. Matthew Biesecker.
+
+## Position after graduating
+
+**Data Analyst**, First PREMIER Bank, Sioux Falls, South Dakota.
+
+## Education
+
+- **MS**, South Dakota State University (2022)

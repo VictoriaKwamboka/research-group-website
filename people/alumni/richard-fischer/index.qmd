@@ -1,0 +1,43 @@
+---
+title: "Richard Fischer"
+subtitle: "Master's Student"
+lastname: "Fischer"
+started: "2021"
+ended: "2022"
+position: "Data Scientist, Vermeer Corporation"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/richardjamesfischer/
+---
+
+## Current position
+
+**Data Scientist**, Vermeer Corporation (2023–present).
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2022)
+- **BS in Mathematics and Data Science**, South Dakota State University (2021)
+
+## Work with the group
+
+As a graduate research assistant (2022), he predicted soybean yield from satellite imagery with computationally efficient Bayesian spatial regression models.
+
+## Previous roles and internships
+
+- **Data Analyst**, Vermeer Corporation (2022–2023)
+- **Data Analyst Intern**, Vermeer Corporation (2021–2022)
+- **Graduate Research Assistant**, South Dakota State University (2022)
+- **Graduate Teaching Assistant**, South Dakota State University (2021)
+
+## Publications with the group
+
+- **Fischer, R. J.**, **Moradi Rekabdarkolaee, H.**, Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. *Agronomy Journal*, 116(6), 2841–2849. \[[journal](https://doi.org/10.1002/agj2.21670)\]

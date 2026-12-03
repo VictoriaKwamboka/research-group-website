@@ -88,7 +88,7 @@ Current graduate students in the group.
 ::: {.pub-recent}
 - **Kwamboka, V.**, Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & **Moradi Rekabdarkolaee, H.** (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. *Vadose Zone Journal*, 25(4), e70131. \[[journal](https://doi.org/10.1002/vzj2.70131)\]
 - **Peter, J.**, Li, M., Brennan, J., Menendez, H., & **Moradi Rekabdarkolaee, H.** (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. *Journal of Animal Science*, 104, skaf439. \[[journal](https://doi.org/10.1093/jas/skaf439)\]
-- Giefer, C., Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\]
+- **Giefer, C.**, Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\]
 :::
 
 ::: {.more-link}
@@ -101,8 +101,8 @@ Current graduate students in the group.
 <div class="course-cols">
 <div>
 <h3>Fall 2026 at BGSU</h3>
-<div class="course-row"><span class="course-code">DATA 7440</span><div class="course-info"><strong>Advanced Topics in Data Mining</strong><small>Graduate course, Ph.D. in Data Science</small></div></div>
-<div class="course-row"><span class="course-code">BA 1600</span><div class="course-info"><strong>Business Mathematics and Computational Calculus</strong><small>Two sections</small></div></div>
+<div class="course-row"><span class="course-code">DATA 7440</span><div class="course-info"><strong>Advanced Data Mining</strong><small>Graduate course, Applied Statistics and Data Science</small></div></div>
+<div class="course-row"><span class="course-code">BA 1600</span><div class="course-info"><strong>Business Calculus</strong><small>Undergraduate course for business majors</small></div></div>
 </div>
 <div>
 <h3>Open course materials</h3>

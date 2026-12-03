@@ -1,6 +1,5 @@
 ---
 title: "Research Group"
-subtitle: "Students advised by Hossein Moradi Rekabdarkolaee"
 page-layout: full
 # To add someone, copy a person's folder in people/current/ (or people/alumni/), rename it, and edit index.qmd and the photo.
 # Every folder there is listed automatically, and each card links to that person's profile page.
@@ -16,7 +15,7 @@ listing:
 
 - id: past-students
   contents: "people/alumni/*/index.qmd"
-  sort: "lastname asc"
+  sort: ["ended desc", "lastname asc"]
   type: table
   fields: [image, title, subtitle, position, started, ended]
   image-height: 25px

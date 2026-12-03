@@ -1,0 +1,42 @@
+---
+title: "Clarissa Giefer"
+subtitle: "Master's Student"
+lastname: "Giefer"
+started: "2021"
+ended: "2023"
+position: "PhD student, South Dakota State University"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/clarissa-resmen-831b5617a/
+---
+
+## Current position
+
+**PhD student in Computational Science and Statistics** (statistics specialization), South Dakota State University (2023–2026), and a graduate teaching assistant there since 2021.
+
+## Education
+
+- **PhD in Computational Science and Statistics**, South Dakota State University (2023–2026)
+- **MS in Mathematics and Statistics**, South Dakota State University (2023)
+- **BS in Mathematics**, South Dakota State University (2021)
+- **AA**, South Central College (2018)
+
+## Work with the group
+
+Her master's research used tensor regression to analyze the effect of alcohol on the brain from imaging data.
+
+## Previous roles
+
+- **Business Analyst**, Daktronics, Brookings, South Dakota (2019–2021)
+
+## Publications with the group
+
+- **Giefer, C.**, Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\]

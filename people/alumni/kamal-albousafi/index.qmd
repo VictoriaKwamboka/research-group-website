@@ -1,0 +1,32 @@
+---
+title: "Kamal Albousafi"
+subtitle: "Undergraduate Researcher"
+lastname: "Albousafi"
+started: "2024"
+ended: "2025"
+position: ""
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/kamal-albousafi/
+---
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2026)
+- **BS in Mathematics** and **BS in Data Science**, South Dakota State University (2025)
+
+## Work with the group
+
+From 2024 to 2025, funded by SDSU and the NSF REU program, he worked on Bayesian dynamic models, forecasting crop health from Landsat NDVI data with dynamic linear models and the Kalman filter. He won the Best Undergraduate Poster Presentation award at the 2025 SDSU Data Science Symposium. As a graduate research assistant (2025–2026) he developed molecular docking models.
+
+## Presentations with the group
+
+- **Albousafi, K.**, **Moradi Rekabdarkolaee, H.**, & Kimn, J.-H. (2025). Filters for forecasting crop health: analyzing and projecting the temporal evolution of Landsat NDVI data using dynamic linear models and the Kalman filter. Poster, *SDSU Data Science Symposium*. \[[abstract](https://openprairie.sdstate.edu/datascience_symposium/2025/posters/2)\]
