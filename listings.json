@@ -1,0 +1,25 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/people/current/henrietta-adei-kotey/index.html",
+      "/people/current/ismail-adigun-olayemi/index.html",
+      "/people/current/jesto-peter/index.html",
+      "/people/current/leakey-omolo/index.html",
+      "/people/current/michael-kojo-abalo/index.html",
+      "/people/current/victoria-kwamboka/index.html"
+    ]
+  },
+  {
+    "listing": "/people.html",
+    "items": [
+      "/people/current/henrietta-adei-kotey/index.html",
+      "/people/current/ismail-adigun-olayemi/index.html",
+      "/people/current/jesto-peter/index.html",
+      "/people/current/leakey-omolo/index.html",
+      "/people/current/michael-kojo-abalo/index.html",
+      "/people/current/victoria-kwamboka/index.html",
+      "/people/alumni/prince-agyapong/index.html"
+    ]
+  }
+]

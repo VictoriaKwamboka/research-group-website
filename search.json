@@ -1,0 +1,366 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "DATA 7440Advanced Topics in Data MiningFall 2026 · Bowling Green State University · graduate course in the Ph.D. in Data Science program\nBA 1600Business Mathematics and Computational CalculusFall 2026 · Bowling Green State University · two sections"
+  },
+  {
+    "objectID": "teaching.html#fall-2026",
+    "href": "teaching.html#fall-2026",
+    "title": "Teaching",
+    "section": "",
+    "text": "DATA 7440Advanced Topics in Data MiningFall 2026 · Bowling Green State University · graduate course in the Ph.D. in Data Science program\nBA 1600Business Mathematics and Computational CalculusFall 2026 · Bowling Green State University · two sections"
+  },
+  {
+    "objectID": "teaching.html#course-materials",
+    "href": "teaching.html#course-materials",
+    "title": "Teaching",
+    "section": "Course materials",
+    "text": "Course materials\nCourses and workshops he taught at South Dakota State University (2018–2025). The lecture notes are freely available on GitHub.\n\nSTAT 460/560: Time Series Analysis\nAn introduction to the concepts, methods and applications of time series analysis, covering trend models, ARMA and ARIMA models, model specification, parameter estimation, model diagnostics, forecasting, seasonal models, time series regression and models of heteroscedasticity. The course emphasizes estimation and interpretation, prediction and inference. The notes follow Cryer and Chan, Time Series Analysis With Applications in R (2nd ed.), and Shumway and Stoffer, Time Series Analysis and Its Applications: With R Examples (4th ed.).\n Lecture notes\n\n\nRegression Models\nLecture notes on simple and multiple linear regression, nonlinear regression, generalized linear models and regression with autocorrelated data. The notes draw on Kutner, Nachtsheim and Neter, Applied Linear Regression Models; Rencher and Schaalje, Linear Models in Statistics; Montgomery, Peck and Vining, Introduction to Linear Regression Analysis; Myers, Classical and Modern Regression with Applications; and Agresti, Categorical Data Analysis.\n Lecture notes\n\n\nWorkshop: Introduction to Data Analysis with R (Spring 2023)\nA hands-on workshop introducing R to graduate students and researchers in the College of Agriculture, Food & Environmental Sciences at South Dakota State University.\n Workshop materials"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Kwamboka, V., Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & Moradi Rekabdarkolaee, H. (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. Vadose Zone Journal, 25(4), e70131. [journal] \n\n\n\nPeter, J., Li, M., Brennan, J., Menendez, H., & Moradi Rekabdarkolaee, H. (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. Journal of Animal Science, 104, skaf439. [journal] \n\n\n\nAgyapong, P., Longacre, L., Brooks, P., Moradi Rekabdarkolaee, H., Ngorsuraches, S., O’Connor, A., Michael, S., & Varilek, B. M. (2026). The Association of Social Determinants of Health on Mortality among Adults with End-Stage Kidney Disease: a Systematic Review and Meta-Analysis. Journal of Racial and Ethnic Health Disparities. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., Longacre, L. E., Isaacson, M. J., & Varilek, B. M. (2026). Hospice Referral Rate Disparities of American Indian/Alaska Native Kidney Transplant Recipients with End-Stage Kidney Disease: A Retrospective Cohort Analysis. American Journal of Hospice and Palliative Medicine, 43(3), 249–256. [journal] \n\n\n\nGiefer, C., Ma, L., & Moradi Rekabdarkolaee, H. (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. Arabian Journal of Mathematics, 15(1), 193–204. [journal] \n\n\n\nCox, B., Varilek, B. M., Mehan, S., & Moradi Rekabdarkolaee, H. (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. Discover Public Health, 23(1), 1805. [journal] \n\n\n\nMenendez III, H. M., Chang, Y., Palmer, E., La Manna, F., Moreno, E. R. V., Parsons, I., Turner, B. L., Moradi Rekabdarkolaee, H., Husmann, A. L., & Tedeschi, L. O. (2026). ASAS-NANP SYMPOSIUM: mathematical modeling in animal nutrition: the importance of animal science flight simulators to enhance the competitiveness and sustainability of livestock production. Journal of Animal Science, 104, skaf440. [journal] \n\n\n\nMollman, S., Dowling, T., Woolridge, P., Hillmer, J., Odom, J., Bakitas, M., Moradi Rekabdarkolaee, H., & Varilek, B. M. (2026). A descriptive study of cancer care experiences and burden of rural South Dakotans. Palliative Care and Social Practice, 20, 26323524261438152. [journal] \n\n\n\nLamichhane, M., Mehan, S., Mankin, K. R., Trooien, T., Maimaitijiang, M., & Moradi Rekabdarkolaee, H. (2026). Explainable machine learning reveals water-related drivers of sub-field dryland wheat yield variability. European Journal of Agronomy, 181, 128296. [journal] \n\n\n\nSpors, A., Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & Moradi Rekabdarkolaee, H. (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. Statistics and Public Policy, 13(1), 2704953. [journal] \n\n\n\nSmith, A., Donelan, M., Moradi Rekabdarkolaee, H., Brooks, P., Varilek, B. M., Ngorsuraches, S., Schrier, J., Dell, A., & Michael, S. (2026). The prediction of all-cause mortality in end-stage kidney disease patients using social determinants of health: A machine learning framework. Informatics in Medicine Unlocked, 64, 101779. [journal] \n\n\n\nAslami, P., Aryal, T., Bhujel, N., Moradi Rekabdarkolaee, H., Wang, Z., & Hansen, T. M. (2026). Reinforcement Learning‐Based Fast Frequency Response Using Energy Storage for Remote Microgrids. IET Energy Systems Integration, 8(1), e70030. [journal] \n\n\n\nAsiedu, S. T., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2026). Time-Coupled Optimal Power Flow Incorporating DER Volt–VAR Dynamics for Voltage Recovery and Stability. 2026 IEEE Green Technologies Conference (GreenTech), 1–6. [conference] \n\n\n\nAhlersmeyer, A., Clay, D., Kovács, P., Osterloh, K., Moradi Rekabdarkolaee, H., & Clark, J. (2025). Relationships among soil test potassium forms influenced by clay mineralogy. Soil Science Society of America Journal, 89(1), e70015. [journal] \n\n\n\nVarilek, B. M., Isaacson, M. J., & Moradi Rekabdarkolaee, H. (2025). Evaluating Disparities in End-Stage Kidney Disease Survival Among American Indian/Alaska Native Persons with Diabetes. Journal of Racial and Ethnic Health Disparities, 12(6), 3733–3743. [journal] \n\n\n\nAsiedu, S. T., Aryal, T., Suvedi, A., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2025). A Review of Dynamic Constraint Integration Into Steady-State Power System Optimization Models for IBR-Dominated Systems. IEEE Access, 13, 202665–202699. [journal] \n\n\n\nSuvedi, A., Asiedu, S. T., Moradi Rekabdarkolaee, H., Hansen, T. M., & Guruwacharya, N. (2025). Grid Support Capacity Estimation of DERs using Spatiotemporally Downscaled Solar Irradiance. 2025 57th North American Power Symposium (NAPS), 1–6. [conference] \n\n\n\nMeyer, N., Donelan, M., Moradi Rekabdarkolaee, H., Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Estimating Short-Term and Long-Term Survival for Patients With Kidney Failure Using a Mixture Survival Model. Kidney Medicine, 8(3), 101232. [journal] \n\n\n\nAsiedu, S., Suvedi, A., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. (2025). Spatiotemporal Downscaling Model for Solar Irradiance Forecast Using Nearest-Neighbor Random Forest and Gaussian Process. Energies, 18(10), 2447. [journal] \n\n\n\nAryal, T., Aslami, P., Bhujel, N., Moradi Rekabdarkolaee, H., Fu, K., Wang, Z., & Hansen, T. M. (2025). Active Learning of Microgrid Frequency Dynamics Using Neural Ordinary Differential Equations. IET Energy Systems Integration, 7(1), e70020. [journal] \n\n\n\nPeter, J., Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Forecasting and Downscaling Solar Irradiance using Transformer Models. 2025 IEEE Kiel PowerTech, 1–6. [conference] \n\n\n\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Downscaling and Forecasting Solar Irradiance with RNN, LSTM, and Transformer Models. 2025 57th North American Power Symposium (NAPS), 1–6. [conference] \n\n\n\nNyaupane, S. K., Asiedu, S. T., Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). NN-XGBoost: Nearest-Neighbor eXtreme Gradient Boosting for Temporal Downscaling and Prediction. 2025 IEEE Kiel PowerTech, 1–6. [conference] \n\n\n\nMay, P., & Moradi Rekabdarkolaee, H. (2024). Dimension reduction for spatial regression: Spatial predictor envelope. Spatial Statistics, 61, 100838. [journal] \n\n\n\nFischer, R. J., Moradi Rekabdarkolaee, H., Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. Agronomy Journal, 116(6), 2841–2849. [journal] \n\n\n\nJoshi, D. R., Clay, S. A., Sharma, P., Moradi Rekabdarkolaee, H., Kharel, T., Rizzo, D. M., Thapa, R., & Clay, D. E. (2024). Artificial intelligence and satellite‐based remote sensing can be used to predict soybean (Glycine max) yield. Agronomy Journal, 116(3), 917–930. [journal] \n\n\n\nPoudel, B., Guruwacharya, N., Subedi, S., Tamrakar, U., Wilches-Bernal, F., Moradi Rekabdarkolaee, H., Hansen, T. M., & Tonkoski, R. (2024). Experimentation in Exploring Photovoltaic Inverter Dynamics Under Different Irradiance Levels Through a Data-Driven Approach. IEEE Access, 12, 164137–164150. [journal] \n\n\n\nRauniyar, M., Bhujel, N., Aryal, T., Cicilio, P., Tamrakar, U., Fourney, R., Moradi Rekabdarkolaee, H., Shirazi, M., Hansen, T. M., & Tonkoski, R. (2024). Experimental Validation of a Diesel Genset Frequency Dynamics Model for Use in Remote Area Power Systems. IEEE Access, 12, 86319–86332. [journal] \n\n\n\nSubedi, S., Poudel, B., Aslami, P., Fourney, R., Moradi Rekabdarkolaee, H., Tonkoski, R., & Hansen, T. M. (2023). Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function. e-Prime - Advances in Electrical Engineering, Electronics and Energy, 6, 100365. [journal] \n\n\n\nMay, P., Biesecker, M., & Moradi Rekabdarkolaee, H. (2022). Response envelopes for linear coregionalization models. Journal of Multivariate Analysis, 192, 105015. [journal] \n\n\n\nKoparan, M. H., Moradi Rekabdarkolaee, H., Sood, K., Westhoff, S. M., Reese, C. L., & Malo, D. D. (2022). Estimating soil organic carbon levels in cultivated soils from satellite image using parametric and data-driven methods. International Journal of Remote Sensing, 43(9), 3429–3449. [journal] \n\n\n\nPoudel, B., Aslami, P., Aryal, T., Bhujel, N., Rai, A., Rauniyar, M., Moradi Rekabdarkolaee, H., Tamrakar, U., Hansen, T. M., & Tonkoski, R. (2022). Comparative Analysis of State and Parameter Estimation Techniques for Power System Frequency Dynamics. 2022 International Symposium on Power Electronics, Electrical Drives, Automation and Motion (SPEEDAM), 754–761. [conference] \n\n\n\nShafie, K., Faridrohani, M. R., Noorbaloochi, S., & Moradi Rekabdarkolaee, H. (2021). A Global Bayes Factor for Observations on an Infinite-Dimensional Hilbert Space, Applied to Signal Detection in fMRI. Austrian Journal of Statistics, 50(3), 66–76. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., Wang, Q., Naji, Z., & Fuentes, M. (2020). New Parsimonious Multivariate Spatial Model: Spatial Envelope. Statistica Sinica, 30(3), 1583–1604. [journal] [code] \n\n\n\nRogen, A. J., & Moradi Rekabdarkolaee, H. (2020). Retrospective review of cataract surgery outcomes in Miniature Schnauzers. Veterinary Ophthalmology, 23(3), 552–559. [journal] \n\n\n\nZadehbagheri, F., Hosseini, E., Bagheri-Hosseinabadi, Z., Moradi Rekabdarkolaee, H., & Sadeghi, I. (2019). Profiling of miRNAs in serum of children with attention-deficit hyperactivity disorder shows significant alterations. Journal of Psychiatric Research, 109, 185–192. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., & Wang, Q. (2017). Variable selection through adaptive MAVE. Statistics & Probability Letters, 128, 44–51. [journal] \n\n\n\nHassamal, S., Fernandez, A., Moradi Rekabdarkolaee, H., & Pandurangi, A. (2015). QTc Prolongation in Veterans With Heroin Dependence on Methadone Maintenance Treatment. International Journal of High Risk Behaviors and Addiction, 4(2). [journal] \n\nSee more on Google Scholar\n\n\n\n\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2026). RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling. arXiv preprint arXiv:2611.03738. [preprint]\n\n\n\nAbalo, M., Brennan, J., & Moradi Rekabdarkolaee, H. (2026). Infectious Bovine Pinkeye Detection Using Computer Vision and Imbalance-Aware Learning. arXiv preprint arXiv:2609.23714. [preprint]\n\n\n\nNaji, Z., Fuentes, M., Ma, L., & Moradi Rekabdarkolaee, H. (2026). Bayesian Tensor Regression for Neuroimaging Data. arXiv preprint arXiv:2609.27880. [preprint]\n\n\n\nArya, S., Soale, A.-N., & Moradi Rekabdarkolaee, H. (2026). Near-Optimal Nitrogen Recommendations for Precision Agriculture via Sequential Screening and Hierarchical Refinement. arXiv preprint arXiv:2606.31661. [preprint]\n\n\n\nVarilek, B. M., Longacre, L. E., Shokoohi, F., Shade, M. Y., Ravipati, P., & Moradi Rekabdarkolaee, H. (2026). Predicting Hospice Use Among American Indian/Alaska Native Persons with End-Stage Kidney Disease. [preprint]\n\n\n\nAsiedu, S. T., Aryal, T., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2025). Computationally Efficient Spline-Based Modeling of DER Dynamics for Voltage Stability in Active Distribution Networks. arXiv preprint arXiv:2511.04917. [preprint]\n\n\n\nMeyer, N., Moradi Rekabdarkolaee, H., Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Development and Validation of Survival Scores and the Assessment of Spatial Trends in End-Stage Kidney Disease Outcomes. [preprint]"
+  },
+  {
+    "objectID": "publications.html#journal-articles-and-preprints",
+    "href": "publications.html#journal-articles-and-preprints",
+    "title": "Publications",
+    "section": "",
+    "text": "Kwamboka, V., Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & Moradi Rekabdarkolaee, H. (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. Vadose Zone Journal, 25(4), e70131. [journal] \n\n\n\nPeter, J., Li, M., Brennan, J., Menendez, H., & Moradi Rekabdarkolaee, H. (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. Journal of Animal Science, 104, skaf439. [journal] \n\n\n\nAgyapong, P., Longacre, L., Brooks, P., Moradi Rekabdarkolaee, H., Ngorsuraches, S., O’Connor, A., Michael, S., & Varilek, B. M. (2026). The Association of Social Determinants of Health on Mortality among Adults with End-Stage Kidney Disease: a Systematic Review and Meta-Analysis. Journal of Racial and Ethnic Health Disparities. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., Longacre, L. E., Isaacson, M. J., & Varilek, B. M. (2026). Hospice Referral Rate Disparities of American Indian/Alaska Native Kidney Transplant Recipients with End-Stage Kidney Disease: A Retrospective Cohort Analysis. American Journal of Hospice and Palliative Medicine, 43(3), 249–256. [journal] \n\n\n\nGiefer, C., Ma, L., & Moradi Rekabdarkolaee, H. (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. Arabian Journal of Mathematics, 15(1), 193–204. [journal] \n\n\n\nCox, B., Varilek, B. M., Mehan, S., & Moradi Rekabdarkolaee, H. (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. Discover Public Health, 23(1), 1805. [journal] \n\n\n\nMenendez III, H. M., Chang, Y., Palmer, E., La Manna, F., Moreno, E. R. V., Parsons, I., Turner, B. L., Moradi Rekabdarkolaee, H., Husmann, A. L., & Tedeschi, L. O. (2026). ASAS-NANP SYMPOSIUM: mathematical modeling in animal nutrition: the importance of animal science flight simulators to enhance the competitiveness and sustainability of livestock production. Journal of Animal Science, 104, skaf440. [journal] \n\n\n\nMollman, S., Dowling, T., Woolridge, P., Hillmer, J., Odom, J., Bakitas, M., Moradi Rekabdarkolaee, H., & Varilek, B. M. (2026). A descriptive study of cancer care experiences and burden of rural South Dakotans. Palliative Care and Social Practice, 20, 26323524261438152. [journal] \n\n\n\nLamichhane, M., Mehan, S., Mankin, K. R., Trooien, T., Maimaitijiang, M., & Moradi Rekabdarkolaee, H. (2026). Explainable machine learning reveals water-related drivers of sub-field dryland wheat yield variability. European Journal of Agronomy, 181, 128296. [journal] \n\n\n\nSpors, A., Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & Moradi Rekabdarkolaee, H. (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. Statistics and Public Policy, 13(1), 2704953. [journal] \n\n\n\nSmith, A., Donelan, M., Moradi Rekabdarkolaee, H., Brooks, P., Varilek, B. M., Ngorsuraches, S., Schrier, J., Dell, A., & Michael, S. (2026). The prediction of all-cause mortality in end-stage kidney disease patients using social determinants of health: A machine learning framework. Informatics in Medicine Unlocked, 64, 101779. [journal] \n\n\n\nAslami, P., Aryal, T., Bhujel, N., Moradi Rekabdarkolaee, H., Wang, Z., & Hansen, T. M. (2026). Reinforcement Learning‐Based Fast Frequency Response Using Energy Storage for Remote Microgrids. IET Energy Systems Integration, 8(1), e70030. [journal] \n\n\n\nAsiedu, S. T., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2026). Time-Coupled Optimal Power Flow Incorporating DER Volt–VAR Dynamics for Voltage Recovery and Stability. 2026 IEEE Green Technologies Conference (GreenTech), 1–6. [conference] \n\n\n\nAhlersmeyer, A., Clay, D., Kovács, P., Osterloh, K., Moradi Rekabdarkolaee, H., & Clark, J. (2025). Relationships among soil test potassium forms influenced by clay mineralogy. Soil Science Society of America Journal, 89(1), e70015. [journal] \n\n\n\nVarilek, B. M., Isaacson, M. J., & Moradi Rekabdarkolaee, H. (2025). Evaluating Disparities in End-Stage Kidney Disease Survival Among American Indian/Alaska Native Persons with Diabetes. Journal of Racial and Ethnic Health Disparities, 12(6), 3733–3743. [journal] \n\n\n\nAsiedu, S. T., Aryal, T., Suvedi, A., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2025). A Review of Dynamic Constraint Integration Into Steady-State Power System Optimization Models for IBR-Dominated Systems. IEEE Access, 13, 202665–202699. [journal] \n\n\n\nSuvedi, A., Asiedu, S. T., Moradi Rekabdarkolaee, H., Hansen, T. M., & Guruwacharya, N. (2025). Grid Support Capacity Estimation of DERs using Spatiotemporally Downscaled Solar Irradiance. 2025 57th North American Power Symposium (NAPS), 1–6. [conference] \n\n\n\nMeyer, N., Donelan, M., Moradi Rekabdarkolaee, H., Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Estimating Short-Term and Long-Term Survival for Patients With Kidney Failure Using a Mixture Survival Model. Kidney Medicine, 8(3), 101232. [journal] \n\n\n\nAsiedu, S., Suvedi, A., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. (2025). Spatiotemporal Downscaling Model for Solar Irradiance Forecast Using Nearest-Neighbor Random Forest and Gaussian Process. Energies, 18(10), 2447. [journal] \n\n\n\nAryal, T., Aslami, P., Bhujel, N., Moradi Rekabdarkolaee, H., Fu, K., Wang, Z., & Hansen, T. M. (2025). Active Learning of Microgrid Frequency Dynamics Using Neural Ordinary Differential Equations. IET Energy Systems Integration, 7(1), e70020. [journal] \n\n\n\nPeter, J., Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Forecasting and Downscaling Solar Irradiance using Transformer Models. 2025 IEEE Kiel PowerTech, 1–6. [conference] \n\n\n\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Downscaling and Forecasting Solar Irradiance with RNN, LSTM, and Transformer Models. 2025 57th North American Power Symposium (NAPS), 1–6. [conference] \n\n\n\nNyaupane, S. K., Asiedu, S. T., Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). NN-XGBoost: Nearest-Neighbor eXtreme Gradient Boosting for Temporal Downscaling and Prediction. 2025 IEEE Kiel PowerTech, 1–6. [conference] \n\n\n\nMay, P., & Moradi Rekabdarkolaee, H. (2024). Dimension reduction for spatial regression: Spatial predictor envelope. Spatial Statistics, 61, 100838. [journal] \n\n\n\nFischer, R. J., Moradi Rekabdarkolaee, H., Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. Agronomy Journal, 116(6), 2841–2849. [journal] \n\n\n\nJoshi, D. R., Clay, S. A., Sharma, P., Moradi Rekabdarkolaee, H., Kharel, T., Rizzo, D. M., Thapa, R., & Clay, D. E. (2024). Artificial intelligence and satellite‐based remote sensing can be used to predict soybean (Glycine max) yield. Agronomy Journal, 116(3), 917–930. [journal] \n\n\n\nPoudel, B., Guruwacharya, N., Subedi, S., Tamrakar, U., Wilches-Bernal, F., Moradi Rekabdarkolaee, H., Hansen, T. M., & Tonkoski, R. (2024). Experimentation in Exploring Photovoltaic Inverter Dynamics Under Different Irradiance Levels Through a Data-Driven Approach. IEEE Access, 12, 164137–164150. [journal] \n\n\n\nRauniyar, M., Bhujel, N., Aryal, T., Cicilio, P., Tamrakar, U., Fourney, R., Moradi Rekabdarkolaee, H., Shirazi, M., Hansen, T. M., & Tonkoski, R. (2024). Experimental Validation of a Diesel Genset Frequency Dynamics Model for Use in Remote Area Power Systems. IEEE Access, 12, 86319–86332. [journal] \n\n\n\nSubedi, S., Poudel, B., Aslami, P., Fourney, R., Moradi Rekabdarkolaee, H., Tonkoski, R., & Hansen, T. M. (2023). Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function. e-Prime - Advances in Electrical Engineering, Electronics and Energy, 6, 100365. [journal] \n\n\n\nMay, P., Biesecker, M., & Moradi Rekabdarkolaee, H. (2022). Response envelopes for linear coregionalization models. Journal of Multivariate Analysis, 192, 105015. [journal] \n\n\n\nKoparan, M. H., Moradi Rekabdarkolaee, H., Sood, K., Westhoff, S. M., Reese, C. L., & Malo, D. D. (2022). Estimating soil organic carbon levels in cultivated soils from satellite image using parametric and data-driven methods. International Journal of Remote Sensing, 43(9), 3429–3449. [journal] \n\n\n\nPoudel, B., Aslami, P., Aryal, T., Bhujel, N., Rai, A., Rauniyar, M., Moradi Rekabdarkolaee, H., Tamrakar, U., Hansen, T. M., & Tonkoski, R. (2022). Comparative Analysis of State and Parameter Estimation Techniques for Power System Frequency Dynamics. 2022 International Symposium on Power Electronics, Electrical Drives, Automation and Motion (SPEEDAM), 754–761. [conference] \n\n\n\nShafie, K., Faridrohani, M. R., Noorbaloochi, S., & Moradi Rekabdarkolaee, H. (2021). A Global Bayes Factor for Observations on an Infinite-Dimensional Hilbert Space, Applied to Signal Detection in fMRI. Austrian Journal of Statistics, 50(3), 66–76. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., Wang, Q., Naji, Z., & Fuentes, M. (2020). New Parsimonious Multivariate Spatial Model: Spatial Envelope. Statistica Sinica, 30(3), 1583–1604. [journal] [code] \n\n\n\nRogen, A. J., & Moradi Rekabdarkolaee, H. (2020). Retrospective review of cataract surgery outcomes in Miniature Schnauzers. Veterinary Ophthalmology, 23(3), 552–559. [journal] \n\n\n\nZadehbagheri, F., Hosseini, E., Bagheri-Hosseinabadi, Z., Moradi Rekabdarkolaee, H., & Sadeghi, I. (2019). Profiling of miRNAs in serum of children with attention-deficit hyperactivity disorder shows significant alterations. Journal of Psychiatric Research, 109, 185–192. [journal] \n\n\n\nMoradi Rekabdarkolaee, H., & Wang, Q. (2017). Variable selection through adaptive MAVE. Statistics & Probability Letters, 128, 44–51. [journal] \n\n\n\nHassamal, S., Fernandez, A., Moradi Rekabdarkolaee, H., & Pandurangi, A. (2015). QTc Prolongation in Veterans With Heroin Dependence on Methadone Maintenance Treatment. International Journal of High Risk Behaviors and Addiction, 4(2). [journal] \n\nSee more on Google Scholar\n\n\n\n\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2026). RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling. arXiv preprint arXiv:2611.03738. [preprint]\n\n\n\nAbalo, M., Brennan, J., & Moradi Rekabdarkolaee, H. (2026). Infectious Bovine Pinkeye Detection Using Computer Vision and Imbalance-Aware Learning. arXiv preprint arXiv:2609.23714. [preprint]\n\n\n\nNaji, Z., Fuentes, M., Ma, L., & Moradi Rekabdarkolaee, H. (2026). Bayesian Tensor Regression for Neuroimaging Data. arXiv preprint arXiv:2609.27880. [preprint]\n\n\n\nArya, S., Soale, A.-N., & Moradi Rekabdarkolaee, H. (2026). Near-Optimal Nitrogen Recommendations for Precision Agriculture via Sequential Screening and Hierarchical Refinement. arXiv preprint arXiv:2606.31661. [preprint]\n\n\n\nVarilek, B. M., Longacre, L. E., Shokoohi, F., Shade, M. Y., Ravipati, P., & Moradi Rekabdarkolaee, H. (2026). Predicting Hospice Use Among American Indian/Alaska Native Persons with End-Stage Kidney Disease. [preprint]\n\n\n\nAsiedu, S. T., Aryal, T., Wang, Z., Moradi Rekabdarkolaee, H., & Hansen, T. M. (2025). Computationally Efficient Spline-Based Modeling of DER Dynamics for Voltage Stability in Active Distribution Networks. arXiv preprint arXiv:2511.04917. [preprint]\n\n\n\nMeyer, N., Moradi Rekabdarkolaee, H., Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Development and Validation of Survival Scores and the Assessment of Spatial Trends in End-Stage Kidney Disease Outcomes. [preprint]"
+  },
+  {
+    "objectID": "people/current/victoria-kwamboka/index.html",
+    "href": "people/current/victoria-kwamboka/index.html",
+    "title": "Victoria Kwamboka",
+    "section": "",
+    "text": "Victoria works on predictive modeling and forecasting. She is co-advised by Dr. Hossein Moradi Rekabdarkolaee and Dr. Pei Wang. Her published work combines machine learning models through stacking to estimate soil moisture from gravimetric and in-field sensor data. At South Dakota State University she analyzed large-scale housing and mortgage data."
+  },
+  {
+    "objectID": "people/current/victoria-kwamboka/index.html#research",
+    "href": "people/current/victoria-kwamboka/index.html#research",
+    "title": "Victoria Kwamboka",
+    "section": "",
+    "text": "Victoria works on predictive modeling and forecasting. She is co-advised by Dr. Hossein Moradi Rekabdarkolaee and Dr. Pei Wang. Her published work combines machine learning models through stacking to estimate soil moisture from gravimetric and in-field sensor data. At South Dakota State University she analyzed large-scale housing and mortgage data."
+  },
+  {
+    "objectID": "people/current/victoria-kwamboka/index.html#education",
+    "href": "people/current/victoria-kwamboka/index.html#education",
+    "title": "Victoria Kwamboka",
+    "section": "Education",
+    "text": "Education\n\nPhD in Data Science, Bowling Green State University (2025–present)\nMS in Statistics, South Dakota State University (2024)\nBS in Applied Statistics, Masinde Muliro University of Science and Technology (2020), First Class Honours"
+  },
+  {
+    "objectID": "people/current/victoria-kwamboka/index.html#previous-roles-and-internships",
+    "href": "people/current/victoria-kwamboka/index.html#previous-roles-and-internships",
+    "title": "Victoria Kwamboka",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nGraduate Research Assistant, Bowling Green State University (2025–present)\nQuantitative Analyst Program Intern Associate, Wells Fargo, Charlotte, North Carolina (Summer 2026)\nQuantitative Analyst Intern, Wells Fargo (Summer 2025)\nGraduate Research Assistant, South Dakota State University (2023–2025)\nGraduate Teaching Assistant, South Dakota State University (2022–2023)\nAssistant Program Officer and Analyst, Institute of Economic Affairs Kenya (2021–2022)\nAnalysis Intern, Institute of Economic Affairs Kenya (2020–2021)\nIntern, Guaranty Trust Bank Kenya (2019)\nUndergraduate Research Assistant, Kokoha Consultancy, Dar es Salaam (2018)"
+  },
+  {
+    "objectID": "people/current/victoria-kwamboka/index.html#publications",
+    "href": "people/current/victoria-kwamboka/index.html#publications",
+    "title": "Victoria Kwamboka",
+    "section": "Publications",
+    "text": "Publications\n\nKwamboka, V., Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & Moradi Rekabdarkolaee, H. (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. Vadose Zone Journal, 25(4), e70131. [journal]"
+  },
+  {
+    "objectID": "people/current/leakey-omolo/index.html",
+    "href": "people/current/leakey-omolo/index.html",
+    "title": "Leakey Omolo",
+    "section": "",
+    "text": "Leakey works on spatio-temporal downscaling of solar irradiance. His master’s research at Youngstown State University used ensembles of machine learning algorithms to predict economic recessions."
+  },
+  {
+    "objectID": "people/current/leakey-omolo/index.html#research",
+    "href": "people/current/leakey-omolo/index.html#research",
+    "title": "Leakey Omolo",
+    "section": "",
+    "text": "Leakey works on spatio-temporal downscaling of solar irradiance. His master’s research at Youngstown State University used ensembles of machine learning algorithms to predict economic recessions."
+  },
+  {
+    "objectID": "people/current/leakey-omolo/index.html#education",
+    "href": "people/current/leakey-omolo/index.html#education",
+    "title": "Leakey Omolo",
+    "section": "Education",
+    "text": "Education\n\nPhD in Data Science, Bowling Green State University (2025–present)\nMS in Mathematics and Data Analytics, Youngstown State University (2024)\nGraduate Certificate in Data Analytics, Youngstown State University (2023)\nMSc in Mathematical Science, University of the Western Cape (2014)\nBachelor’s in Mathematics and Physics Education, Egerton University (2012), First Class Honours"
+  },
+  {
+    "objectID": "people/current/leakey-omolo/index.html#previous-roles-and-internships",
+    "href": "people/current/leakey-omolo/index.html#previous-roles-and-internships",
+    "title": "Leakey Omolo",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nResearch Assistant II, Analytics and Research, Office of Analytics, Operations and Research, Bowling Green State University (2025–present)\nAssociate Research Analyst, Fannie Mae, Washington, DC (2024–2025)\nGraduate Research Assistant, Youngstown State University (2022–2024)\nMathematics and Physics Instructor, Teachers Service Commission, Kenya (2015–2022)\nDigital Content Specialist (part-time), Zeraki, Nairobi, Kenya (2015–2022)"
+  },
+  {
+    "objectID": "people/current/leakey-omolo/index.html#publications",
+    "href": "people/current/leakey-omolo/index.html#publications",
+    "title": "Leakey Omolo",
+    "section": "Publications",
+    "text": "Publications\n\nOmolo, L., & Nguyen, N. (2024). Using an ensemble of machine learning algorithms to predict economic recession. Journal of Risk and Financial Management, 17(9), 387. [journal]\nOmolo, L. O. (2024). Applying machine learning algorithms to predict economic recession [Master’s thesis, Youngstown State University]. OhioLINK ETD."
+  },
+  {
+    "objectID": "people/current/ismail-adigun-olayemi/index.html",
+    "href": "people/current/ismail-adigun-olayemi/index.html",
+    "title": "Ismail Adigun Olayemi",
+    "section": "",
+    "text": "PhD in Data Science, Bowling Green State University (2026–present)\nMS in Applied Statistics and Operations Research, Bowling Green State University (2021)\nBS in Economics, Federal University of Agriculture, Abeokuta (2015)"
+  },
+  {
+    "objectID": "people/current/ismail-adigun-olayemi/index.html#education",
+    "href": "people/current/ismail-adigun-olayemi/index.html#education",
+    "title": "Ismail Adigun Olayemi",
+    "section": "",
+    "text": "PhD in Data Science, Bowling Green State University (2026–present)\nMS in Applied Statistics and Operations Research, Bowling Green State University (2021)\nBS in Economics, Federal University of Agriculture, Abeokuta (2015)"
+  },
+  {
+    "objectID": "people/current/ismail-adigun-olayemi/index.html#previous-roles-and-internships",
+    "href": "people/current/ismail-adigun-olayemi/index.html#previous-roles-and-internships",
+    "title": "Ismail Adigun Olayemi",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nData Science Lead, Owens Corning (2025–2026)\nData Scientist, Owens Corning, Toledo, Ohio (2021–2025)\nGlobal Information Services Intern (Analytics), Owens Corning (Summer 2021)\nGraduate Teaching Assistant, Bowling Green State University (2019–2021)\nFinancial and Performance Management Analyst, AXA Mansard, Nigeria (2018–2019)\nResearch Assistant, Centre for Econometric and Allied Research, University of Ibadan (2017–2018)\nCorporate Planning and Development, Tertiary Education Trust Fund (TETFund), Abuja (2016–2017)"
+  },
+  {
+    "objectID": "people/alumni/prince-agyapong/index.html",
+    "href": "people/alumni/prince-agyapong/index.html",
+    "title": "Prince Agyapong",
+    "section": "",
+    "text": "Statistician II, Pentara Corporation, Salt Lake City, Utah (2024–present). He designs and analyzes clinical trials in neurodegenerative diseases and oncology."
+  },
+  {
+    "objectID": "people/alumni/prince-agyapong/index.html#current-position",
+    "href": "people/alumni/prince-agyapong/index.html#current-position",
+    "title": "Prince Agyapong",
+    "section": "",
+    "text": "Statistician II, Pentara Corporation, Salt Lake City, Utah (2024–present). He designs and analyzes clinical trials in neurodegenerative diseases and oncology."
+  },
+  {
+    "objectID": "people/alumni/prince-agyapong/index.html#education",
+    "href": "people/alumni/prince-agyapong/index.html#education",
+    "title": "Prince Agyapong",
+    "section": "Education",
+    "text": "Education\n\nMS in Statistics, South Dakota State University (2024)\nBS in Statistics, University of Ghana (2020)"
+  },
+  {
+    "objectID": "people/alumni/prince-agyapong/index.html#work-with-the-group",
+    "href": "people/alumni/prince-agyapong/index.html#work-with-the-group",
+    "title": "Prince Agyapong",
+    "section": "Work with the group",
+    "text": "Work with the group\nAs a research assistant (2024), he led a meta-analysis of how social determinants of health affect mortality among adults with end-stage kidney disease. He was also a graduate teaching assistant in statistics (2022–2023)."
+  },
+  {
+    "objectID": "people/alumni/prince-agyapong/index.html#publications-with-the-group",
+    "href": "people/alumni/prince-agyapong/index.html#publications-with-the-group",
+    "title": "Prince Agyapong",
+    "section": "Publications with the group",
+    "text": "Publications with the group\n\nAgyapong, P., Longacre, L., Brooks, P., Moradi Rekabdarkolaee, H., Ngorsuraches, S., O’Connor, A., Michael, S., & Varilek, B. M. (2026). The Association of Social Determinants of Health on Mortality among Adults with End-Stage Kidney Disease: a Systematic Review and Meta-Analysis. Journal of Racial and Ethnic Health Disparities. [journal]"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "",
+    "text": "Hossein Moradi Rekabdarkolaee\nAssociate Professor · Novak Family Professor in Data Science\nDepartment of Business Analytics, Economics and Information Systems, Bowling Green State University\nHis group develops statistical and machine learning methods for spatial, environmental, agricultural and health data, from dimension reduction theory to applied collaborations.\n\n Email\n Google Scholar\n ORCID\n GitHub"
+  },
+  {
+    "objectID": "index.html#biography",
+    "href": "index.html#biography",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "Biography",
+    "text": "Biography\n\n\nHossein Moradi Rekabdarkolaee is an associate professor in the Department of Business Analytics, Economics and Information Systems at Bowling Green State University, where he holds the Novak Family Professorship in Data Science. From 2018 to 2025 he was a faculty member in the Department of Mathematics and Statistics at South Dakota State University, where he received the Jerome J. Lohr College of Engineering's Outstanding Early-Career Researcher Award in 2024.\nHis methodological work develops dimension reduction, variable selection and envelope models for spatially correlated data. His collaborative work applies statistical and machine learning to crop and forage yield, livestock health, kidney disease and cancer disparities, and the reliability of power grids, with support from NIH, NSF, USDA and the U.S. Department of Energy.\n\n\nEducation\n\nPh.D., Systems Modeling and AnalysisVirginia Commonwealth University, 2016\nM.S., Operations Research\nM.S., Mathematical StatisticsFocus on spatial statistics\nB.S., Statistics"
+  },
+  {
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "Research areas",
+    "text": "Research areas\n\nDimension reductionEnvelope models, sufficient dimension reduction and variable selection for spatially correlated and high-dimensional data.\nAgriculture and environmentCrop and forage yield, soil moisture and soil carbon from satellite imagery, and deep learning for livestock health.\nPublic healthSurvival and machine learning models for end-stage kidney disease, cancer screening and palliative care.\nPower systemsData-driven models of grid dynamics, and forecasting and downscaling solar irradiance.\n\n\nFunded projects, awards and software"
+  },
+  {
+    "objectID": "index.html#research-group",
+    "href": "index.html#research-group",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "Research group",
+    "text": "Research group\nCurrent graduate students in the group.\n\n\n\n\n\n\n\n\n\n\nHenrietta Adei Kotey\n\n\nGraduate Student\n\n\n\n\n\n\n\n\n\n\n\n\nIsmail Adigun Olayemi\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\nJesto Peter\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\nLeakey Omolo\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\nMichael Kojo Abalo\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\nVictoria Kwamboka\n\n\nPhD Candidate\n\n\n\n\n\nNo matching items\n\n\nCurrent and past members"
+  },
+  {
+    "objectID": "index.html#recent-publications",
+    "href": "index.html#recent-publications",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "Recent publications",
+    "text": "Recent publications\n\n\nKwamboka, V., Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & Moradi Rekabdarkolaee, H. (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. Vadose Zone Journal, 25(4), e70131. [journal]\nPeter, J., Li, M., Brennan, J., Menendez, H., & Moradi Rekabdarkolaee, H. (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. Journal of Animal Science, 104, skaf439. [journal]\nGiefer, C., Ma, L., & Moradi Rekabdarkolaee, H. (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. Arabian Journal of Mathematics, 15(1), 193–204. [journal]\n\n\n\nAll publications"
+  },
+  {
+    "objectID": "index.html#teaching",
+    "href": "index.html#teaching",
+    "title": "Hossein Moradi Rekabdarkolaee",
+    "section": "Teaching",
+    "text": "Teaching\n\n\nFall 2026 at BGSU\nDATA 7440Advanced Topics in Data MiningGraduate course, Ph.D. in Data Science\nBA 1600Business Mathematics and Computational CalculusTwo sections\n\n\nOpen course materials\nSTAT 460/560Time Series AnalysisLecture notes, South Dakota State University\nNotesRegression ModelsLecture notes\nWorkshopIntroduction to Data Analysis with RSpring 2023, workshop materials\n\n\n\nTeaching details"
+  },
+  {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "Research Group",
+    "section": "",
+    "text": "Graduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Candidate\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people.html#current-students",
+    "href": "people.html#current-students",
+    "title": "Research Group",
+    "section": "",
+    "text": "Graduate Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Student\n\n\n\n\n\n\n\n\n\n\n\n\n\nPhD Candidate\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people.html#past-students",
+    "href": "people.html#past-students",
+    "title": "Research Group",
+    "section": "Past Students",
+    "text": "Past Students\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Name\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n \n\n\n\nName\n\n\n\nRole\n\n\n\nCurrent position\n\n\n\nStarted\n\n\n\nEnded\n\n\n\n\n\n\n\n\n\n\n\nPrince Agyapong\n\n\nMaster’s Student\n\n\nStatistician II, Pentara Corporation\n\n\n2022\n\n\n2024\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "people/current/henrietta-adei-kotey/index.html",
+    "href": "people/current/henrietta-adei-kotey/index.html",
+    "title": "Henrietta Adei Kotey",
+    "section": "",
+    "text": "MS in Statistics, South Dakota State University (2024–2026)\nBSc in Mathematics, Kwame Nkrumah University of Science and Technology (2022)"
+  },
+  {
+    "objectID": "people/current/henrietta-adei-kotey/index.html#education",
+    "href": "people/current/henrietta-adei-kotey/index.html#education",
+    "title": "Henrietta Adei Kotey",
+    "section": "",
+    "text": "MS in Statistics, South Dakota State University (2024–2026)\nBSc in Mathematics, Kwame Nkrumah University of Science and Technology (2022)"
+  },
+  {
+    "objectID": "people/current/henrietta-adei-kotey/index.html#previous-roles-and-internships",
+    "href": "people/current/henrietta-adei-kotey/index.html#previous-roles-and-internships",
+    "title": "Henrietta Adei Kotey",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nResearch and Teaching Assistant, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (2023–2024)\nNational Service, Ministry of Finance, Accra, Ghana (2022–2023)"
+  },
+  {
+    "objectID": "people/current/jesto-peter/index.html",
+    "href": "people/current/jesto-peter/index.html",
+    "title": "Jesto Peter",
+    "section": "",
+    "text": "Jesto develops transformer-based deep learning models for forecasting and spatially downscaling solar irradiance, for use in renewable energy and power systems. He is co-advised by Dr. Timothy Hansen. He presented this work at the 2025 North American Power Symposium and at the 2026 Joint Statistical Meetings, where his talk was “A Resolution-Adaptive Transformer for Solar Irradiance Forecasting.” He also works on time series and machine learning methods for livestock production."
+  },
+  {
+    "objectID": "people/current/jesto-peter/index.html#research",
+    "href": "people/current/jesto-peter/index.html#research",
+    "title": "Jesto Peter",
+    "section": "",
+    "text": "Jesto develops transformer-based deep learning models for forecasting and spatially downscaling solar irradiance, for use in renewable energy and power systems. He is co-advised by Dr. Timothy Hansen. He presented this work at the 2025 North American Power Symposium and at the 2026 Joint Statistical Meetings, where his talk was “A Resolution-Adaptive Transformer for Solar Irradiance Forecasting.” He also works on time series and machine learning methods for livestock production."
+  },
+  {
+    "objectID": "people/current/jesto-peter/index.html#education",
+    "href": "people/current/jesto-peter/index.html#education",
+    "title": "Jesto Peter",
+    "section": "Education",
+    "text": "Education\n\nPhD in Data Science, Bowling Green State University (2025–present); began his PhD in Statistics and Data Science at South Dakota State University (2024–2025)\nMS in Statistics, Christ University, Bangalore (2024)\nBS in Mathematics, Loyola College (2022)"
+  },
+  {
+    "objectID": "people/current/jesto-peter/index.html#previous-roles-and-internships",
+    "href": "people/current/jesto-peter/index.html#previous-roles-and-internships",
+    "title": "Jesto Peter",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nData Science Intern, SDSU West River Research and Extension, Rapid City, South Dakota (2026–present)\nData Scientist, Department of Animal Science, South Dakota State University (2026–present)\nGraduate Research Assistant, Bowling Green State University (2025–present)\nGraduate Research Assistant, Statistical Consulting Center, South Dakota State University (2024–2025)\nSoftware Engineering Specialist and Software Developer Intern, Flexiapps Solutions, Bengaluru (2024)\nResearch Intern, ISRO Telemetry, Tracking and Command Network (ISTRAC), Bengaluru (Summer 2023): forecasting the 25th solar cycle with neural networks"
+  },
+  {
+    "objectID": "people/current/jesto-peter/index.html#publications",
+    "href": "people/current/jesto-peter/index.html#publications",
+    "title": "Jesto Peter",
+    "section": "Publications",
+    "text": "Publications\n\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2026). RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling. arXiv preprint arXiv:2611.03738. [preprint]\nPeter, J., Li, M., Brennan, J., Menendez, H., & Moradi Rekabdarkolaee, H. (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. Journal of Animal Science, 104, skaf439. [journal]\nPeter, J., Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Forecasting and downscaling solar irradiance using transformer models. 2025 IEEE Kiel PowerTech, 1–6. [conference]\nPeter, J., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Downscaling and forecasting solar irradiance with RNN, LSTM, and transformer models. 2025 57th North American Power Symposium (NAPS), 1–6. [conference]"
+  },
+  {
+    "objectID": "people/current/michael-kojo-abalo/index.html",
+    "href": "people/current/michael-kojo-abalo/index.html",
+    "title": "Michael Kojo Abalo",
+    "section": "",
+    "text": "Michael uses deep learning to detect bovine pinkeye in cattle and compares strategies for handling class imbalance; he presented this work at the 2026 Joint Statistical Meetings. His earlier research, co-supervised by Dr. Jameson Brennan at South Dakota State University, modeled forage quantity and quality from remote sensing data and machine learning to help producers set stocking rates, track long-term vegetation trends, and manage pastures. He presented it at the 2025 Joint Statistical Meetings and the 2025 U.S. Precision Livestock Farming Conference."
+  },
+  {
+    "objectID": "people/current/michael-kojo-abalo/index.html#research",
+    "href": "people/current/michael-kojo-abalo/index.html#research",
+    "title": "Michael Kojo Abalo",
+    "section": "",
+    "text": "Michael uses deep learning to detect bovine pinkeye in cattle and compares strategies for handling class imbalance; he presented this work at the 2026 Joint Statistical Meetings. His earlier research, co-supervised by Dr. Jameson Brennan at South Dakota State University, modeled forage quantity and quality from remote sensing data and machine learning to help producers set stocking rates, track long-term vegetation trends, and manage pastures. He presented it at the 2025 Joint Statistical Meetings and the 2025 U.S. Precision Livestock Farming Conference."
+  },
+  {
+    "objectID": "people/current/michael-kojo-abalo/index.html#education",
+    "href": "people/current/michael-kojo-abalo/index.html#education",
+    "title": "Michael Kojo Abalo",
+    "section": "Education",
+    "text": "Education\n\nPhD in Data Science, Bowling Green State University (2025–present); began his PhD in Computational Science and Statistics at South Dakota State University (2024–2025)\nMS in Statistics, South Dakota State University (2024)\nBS in Statistics, University of Cape Coast (2020)"
+  },
+  {
+    "objectID": "people/current/michael-kojo-abalo/index.html#previous-roles-and-internships",
+    "href": "people/current/michael-kojo-abalo/index.html#previous-roles-and-internships",
+    "title": "Michael Kojo Abalo",
+    "section": "Previous roles and internships",
+    "text": "Previous roles and internships\n\nGraduate Research Assistant, Bowling Green State University (2025–present)\nHealth Care Data Scientist, COD Health Care, Toledo, Ohio (Summer 2026)\nGraduate Research Assistant, South Dakota State University (2024–2025)\nCredit Risk Analyst Intern, Vervent, Sioux Falls, South Dakota (2023–2024)\nGraduate Teaching Assistant, South Dakota State University (2022–2023)\nResearch and Teaching Assistant, Department of Statistics, University of Cape Coast (2020–2022)\nIntern, Ministry of Finance, Ghana (Summer 2019)"
+  },
+  {
+    "objectID": "people/current/michael-kojo-abalo/index.html#publications",
+    "href": "people/current/michael-kojo-abalo/index.html#publications",
+    "title": "Michael Kojo Abalo",
+    "section": "Publications",
+    "text": "Publications\n\nAbalo, M., Brennan, J., & Moradi Rekabdarkolaee, H. (2026). Infectious Bovine Pinkeye Detection Using Computer Vision and Imbalance-Aware Learning. arXiv preprint arXiv:2609.23714. [preprint]"
+  },
+  {
+    "objectID": "presentations.html",
+    "href": "presentations.html",
+    "title": "Presentations",
+    "section": "",
+    "text": "Group members are in bold. JSM is the Joint Statistical Meetings of the American Statistical Association.\n\n2026\n\nJesto Peter. DowncastFormer: A resolution-adaptive transformer for one-shot solar irradiance forecasting and downscaling. Contributed talk, JSM 2026, Boston, Massachusetts. With Timothy M. Hansen and Hossein Moradi Rekabdarkolaee.\nHossein Moradi Rekabdarkolaee. Bovine pinkeye detection using YOLOv11. Contributed talk, JSM 2026, Boston, Massachusetts.\nMichael Kojo Abalo. Bovine pinkeye detection using YOLOv11. Poster, Section on Statistical Learning and Data Science, JSM 2026, Boston, Massachusetts. With Hossein Moradi Rekabdarkolaee.\n\n\n\n2025\n\nHossein Moradi Rekabdarkolaee. Semi-explainable deep Cox model for analyzing survival time in end-stage kidney diseases. Contributed talk, JSM 2025, Nashville, Tennessee. He also chaired the session “Machines as Observers in Ecological Monitoring.”\nJesto Peter. Forecasting and downscaling solar irradiance using transformers. Contributed talk, JSM 2025, Nashville, Tennessee. With Hossein Moradi Rekabdarkolaee. He also chaired a contributed session on causal analysis.\nJesto Peter. Downscaling and forecasting solar irradiance with RNN, LSTM, and transformer models. 2025 North American Power Symposium (NAPS), Hartford, Connecticut. With Timothy M. Hansen and Hossein Moradi Rekabdarkolaee.\nMichael Kojo Abalo. Modeling forage quantity and quality using machine learning models and remote sensing data. Poster, SPAAC Poster Competition, JSM 2025, Nashville, Tennessee. With Hossein Moradi Rekabdarkolaee.\nMichael Kojo Abalo. Presentation on modeling forage quality and yield to support stocking-rate and pasture-management decisions. 2025 U.S. Precision Livestock Farming Conference, Lincoln, Nebraska. Supervised by Hossein Moradi Rekabdarkolaee and Jameson Brennan.\n\nOther JSM 2025 presentations co-authored by Hossein Moradi Rekabdarkolaee:\n\nAssociation between environmental risk factors and preterm birth defects\nDevelopment and validation of mortality risk scores for persons with end-stage kidney disease\nBayesian machine learning for corn yield prediction using satellite imagery and topographic data\nDownscaling and predicting downward shortwave radiation\nSkew-Gaussian spatiotemporal change of support model (poster)\nAddressing missing data in social determinants of health: imputation and translation (poster)\n\n\n\n2024\n\nHossein Moradi Rekabdarkolaee. Spatio-temporal change of support applied to South Dakota Area Deprivation Index rankings. Contributed talk, JSM 2024, Portland, Oregon.\n\nOther JSM 2024 presentations co-authored by Hossein Moradi Rekabdarkolaee:\n\nComputational method to identify disparities in end-stage kidney disease\nProportional hazards mixture cure models for end-stage kidney disease (poster, SPAAC Poster Competition)\n\n\n\n2023\n\nHossein Moradi Rekabdarkolaee. Corn yield prediction using computationally efficient Bayesian spatial regression models and satellite imagery. Topic-contributed talk, JSM 2023, Toronto, Canada. He also chaired the session “Covariances, Fast Computation, and Modeling Spatial Binary Data.”"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Dimension Reduction and Variable SelectionMultivariate StatisticsSpatial and Spatiotemporal StatisticsFunctional Data AnalysisBig DataMachine LearningEnvironmental DataElectrical DataPublic HealthBrain Imaging\n\n\nEnvelope models and sufficient dimension reduction for spatially correlated responses and predictors, and variable selection.\nCrop and forage yield, soil moisture and soil carbon from satellite imagery, and deep learning for livestock health.\nSurvival and machine learning models for end-stage kidney disease, cancer screening and palliative care.\nData-driven models of grid dynamics, and forecasting and downscaling solar irradiance.\n\n\n\n\n\nDeveloping explainable machine learning and computational methods for identifying geographic and racial disparities in end-stage renal disease. National Institutes of Health (2023–2024).\nCollaborative Research: RII Track-2 FEC: STORM: Data-Driven Approaches for Secure Electric Grids in Communities Disproportionately Impacted by Climate Change. National Science Foundation (2023–2027).\nDevelopment and Validation of Models to Assess Dynamic Response of Converter-Dominated Power Systems across Multiple Spatiotemporal Scales. U.S. Department of Energy, EPSCoR; lead institution University of Alaska Fairbanks (2019–2025, including renewals).\nDSFAS-AI: Leveraging data science, remote sensing, and open source tools to inform grassland management decisions for livestock producers. U.S. Department of Agriculture (2022–2026).\nClimate-Smart Commodities: GEVO Conservation Practice Adoption. U.S. Department of Agriculture (2023–2027).\nPre-pubertal replacement gilt selection through biological indicators. USDA National Institute of Food and Agriculture (2021–2026).\nPalliative Care Use Among American Indians and Alaska Natives with End-Stage Renal Disease Caused by Diabetes. National Institutes of Health (2023–2024).\nAssessment of Vaccine Decision-Making Factors. South Dakota Department of Health Immunization Program (2024).\n\n\n\n\n\nOutstanding Early-Career Researcher Award, Jerome J. Lohr College of Engineering, South Dakota State University (2024)\nEditor’s Pick, Plant Health Progress, Vol. 24, No. 1 (2023)\nMike Kutner Best Faculty Poster Presentation Award, SRCOS Summer Research Conference (2019, 2022, 2023)\nKutner/ASA Junior Faculty Travel Award, SRCOS Summer Research Conference (2017–2019, 2021–2023)\nTravel Award for visiting NCAR, funded by STATMOS (2017)\nBest Oral Presentation Award, Virginia Academy of Science (2015, 2016)\n\n\n\n\n\nspenve: R code for the spatial envelope method (Statistica Sinica, 2020)\n\n\n\n\nAmerican Statistical Association (ASA) · International Society for Bayesian Analysis (ISBA)"
+  },
+  {
+    "objectID": "research.html#research-areas",
+    "href": "research.html#research-areas",
+    "title": "Research",
+    "section": "",
+    "text": "Dimension Reduction and Variable SelectionMultivariate StatisticsSpatial and Spatiotemporal StatisticsFunctional Data AnalysisBig DataMachine LearningEnvironmental DataElectrical DataPublic HealthBrain Imaging\n\n\nEnvelope models and sufficient dimension reduction for spatially correlated responses and predictors, and variable selection.\nCrop and forage yield, soil moisture and soil carbon from satellite imagery, and deep learning for livestock health.\nSurvival and machine learning models for end-stage kidney disease, cancer screening and palliative care.\nData-driven models of grid dynamics, and forecasting and downscaling solar irradiance."
+  },
+  {
+    "objectID": "research.html#selected-funded-projects",
+    "href": "research.html#selected-funded-projects",
+    "title": "Research",
+    "section": "",
+    "text": "Developing explainable machine learning and computational methods for identifying geographic and racial disparities in end-stage renal disease. National Institutes of Health (2023–2024).\nCollaborative Research: RII Track-2 FEC: STORM: Data-Driven Approaches for Secure Electric Grids in Communities Disproportionately Impacted by Climate Change. National Science Foundation (2023–2027).\nDevelopment and Validation of Models to Assess Dynamic Response of Converter-Dominated Power Systems across Multiple Spatiotemporal Scales. U.S. Department of Energy, EPSCoR; lead institution University of Alaska Fairbanks (2019–2025, including renewals).\nDSFAS-AI: Leveraging data science, remote sensing, and open source tools to inform grassland management decisions for livestock producers. U.S. Department of Agriculture (2022–2026).\nClimate-Smart Commodities: GEVO Conservation Practice Adoption. U.S. Department of Agriculture (2023–2027).\nPre-pubertal replacement gilt selection through biological indicators. USDA National Institute of Food and Agriculture (2021–2026).\nPalliative Care Use Among American Indians and Alaska Natives with End-Stage Renal Disease Caused by Diabetes. National Institutes of Health (2023–2024).\nAssessment of Vaccine Decision-Making Factors. South Dakota Department of Health Immunization Program (2024)."
+  },
+  {
+    "objectID": "research.html#honors-and-awards",
+    "href": "research.html#honors-and-awards",
+    "title": "Research",
+    "section": "",
+    "text": "Outstanding Early-Career Researcher Award, Jerome J. Lohr College of Engineering, South Dakota State University (2024)\nEditor’s Pick, Plant Health Progress, Vol. 24, No. 1 (2023)\nMike Kutner Best Faculty Poster Presentation Award, SRCOS Summer Research Conference (2019, 2022, 2023)\nKutner/ASA Junior Faculty Travel Award, SRCOS Summer Research Conference (2017–2019, 2021–2023)\nTravel Award for visiting NCAR, funded by STATMOS (2017)\nBest Oral Presentation Award, Virginia Academy of Science (2015, 2016)"
+  },
+  {
+    "objectID": "research.html#software",
+    "href": "research.html#software",
+    "title": "Research",
+    "section": "",
+    "text": "spenve: R code for the spatial envelope method (Statistica Sinica, 2020)"
+  },
+  {
+    "objectID": "research.html#professional-memberships",
+    "href": "research.html#professional-memberships",
+    "title": "Research",
+    "section": "",
+    "text": "American Statistical Association (ASA) · International Society for Bayesian Analysis (ISBA)"
+  }
+]
