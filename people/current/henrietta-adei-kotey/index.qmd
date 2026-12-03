@@ -1,8 +1,8 @@
 ---
 title: "Henrietta Adei Kotey"
-subtitle: "Graduate Student"
+subtitle: "MS Student"
 lastname: "Kotey"
-started: "2024"
+started: "2026"
 ended: ""
 image: "photo.jpg"
 toc: false
@@ -25,6 +25,7 @@ Two or three sentences on current research: topic, methods, application area, an
 
 ## Education
 
+- **MS in Data Science**, Bowling Green State University (2026–present)
 - **MS in Statistics**, South Dakota State University (2024–2026)
 - **BSc in Mathematics**, Kwame Nkrumah University of Science and Technology (2022)
 
