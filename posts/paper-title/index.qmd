@@ -1,4 +1,5 @@
 ---
+draft: true  # template placeholder: not published
 title: "[Your Paper Title]"
 description: "[Brief description of the paper]"
 subtitle: "*[Journal Name]*"

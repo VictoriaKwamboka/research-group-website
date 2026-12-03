@@ -1,0 +1,45 @@
+---
+title: "Presentations"
+subtitle: "Talks and posters by group members"
+description-meta: "Conference talks and posters by members of the research group"
+title-block-banner: false
+toc: false
+---
+
+Group members are in **bold**. JSM is the Joint Statistical Meetings of the American Statistical Association.
+
+### 2026
+
+- **Jesto Peter**. DowncastFormer: A resolution-adaptive transformer for one-shot solar irradiance forecasting and downscaling. Contributed talk, *JSM 2026*, Boston, Massachusetts. With Timothy M. Hansen and **Hossein Moradi Rekabdarkolaee**.
+- **Hossein Moradi Rekabdarkolaee**. Bovine pinkeye detection using YOLOv11. Contributed talk, *JSM 2026*, Boston, Massachusetts.
+- **Michael Kojo Abalo**. Bovine pinkeye detection using YOLOv11. Poster, Section on Statistical Learning and Data Science, *JSM 2026*, Boston, Massachusetts. With **Hossein Moradi Rekabdarkolaee**.
+
+### 2025
+
+- **Hossein Moradi Rekabdarkolaee**. Semi-explainable deep Cox model for analyzing survival time in end-stage kidney diseases. Contributed talk, *JSM 2025*, Nashville, Tennessee. He also chaired the session "Machines as Observers in Ecological Monitoring."
+- **Jesto Peter**. Forecasting and downscaling solar irradiance using transformers. Contributed talk, *JSM 2025*, Nashville, Tennessee. With **Hossein Moradi Rekabdarkolaee**. He also chaired a contributed session on causal analysis.
+- **Jesto Peter**. Downscaling and forecasting solar irradiance with RNN, LSTM, and transformer models. *2025 North American Power Symposium (NAPS)*, Hartford, Connecticut. With Timothy M. Hansen and **Hossein Moradi Rekabdarkolaee**.
+- **Michael Kojo Abalo**. Modeling forage quantity and quality using machine learning models and remote sensing data. Poster, SPAAC Poster Competition, *JSM 2025*, Nashville, Tennessee. With **Hossein Moradi Rekabdarkolaee**.
+- **Michael Kojo Abalo**. Presentation on modeling forage quality and yield to support stocking-rate and pasture-management decisions. *2025 U.S. Precision Livestock Farming Conference*, Lincoln, Nebraska. Supervised by **Hossein Moradi Rekabdarkolaee** and Jameson Brennan.
+
+Other JSM 2025 presentations co-authored by **Hossein Moradi Rekabdarkolaee**:
+
+- Association between environmental risk factors and preterm birth defects
+- Development and validation of mortality risk scores for persons with end-stage kidney disease
+- Bayesian machine learning for corn yield prediction using satellite imagery and topographic data
+- Downscaling and predicting downward shortwave radiation
+- Skew-Gaussian spatiotemporal change of support model (poster)
+- Addressing missing data in social determinants of health: imputation and translation (poster)
+
+### 2024
+
+- **Hossein Moradi Rekabdarkolaee**. Spatio-temporal change of support applied to South Dakota Area Deprivation Index rankings. Contributed talk, *JSM 2024*, Portland, Oregon.
+
+Other JSM 2024 presentations co-authored by **Hossein Moradi Rekabdarkolaee**:
+
+- Computational method to identify disparities in end-stage kidney disease
+- Proportional hazards mixture cure models for end-stage kidney disease (poster, SPAAC Poster Competition)
+
+### 2023
+
+- **Hossein Moradi Rekabdarkolaee**. Corn yield prediction using computationally efficient Bayesian spatial regression models and satellite imagery. Topic-contributed talk, *JSM 2023*, Toronto, Canada. He also chaired the session "Covariances, Fast Computation, and Modeling Spatial Binary Data."

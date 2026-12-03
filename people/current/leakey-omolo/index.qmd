@@ -1,0 +1,43 @@
+---
+title: "Leakey Omolo"
+subtitle: "PhD Student"
+lastname: "Omolo"
+started: "2025"
+ended: ""
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/leakey-omolo-b7649213b/
+---
+
+## Research
+
+Leakey works on spatio-temporal downscaling of solar irradiance. His master's research at Youngstown State University used ensembles of machine learning algorithms to predict economic recessions.
+
+## Education
+
+- **PhD in Data Science**, Bowling Green State University (2025–present)
+- **MS in Mathematics and Data Analytics**, Youngstown State University (2024)
+- **Graduate Certificate in Data Analytics**, Youngstown State University (2023)
+- **MSc in Mathematical Science**, University of the Western Cape (2014)
+- **Bachelor's in Mathematics and Physics Education**, Egerton University (2012), First Class Honours
+
+## Previous roles and internships
+
+- **Research Assistant II, Analytics and Research**, Office of Analytics, Operations and Research, Bowling Green State University (2025–present)
+- **Associate Research Analyst**, Fannie Mae, Washington, DC (2024–2025)
+- **Graduate Research Assistant**, Youngstown State University (2022–2024)
+- **Mathematics and Physics Instructor**, Teachers Service Commission, Kenya (2015–2022)
+- **Digital Content Specialist** (part-time), Zeraki, Nairobi, Kenya (2015–2022)
+
+## Publications
+
+- **Omolo, L.**, & Nguyen, N. (2024). Using an ensemble of machine learning algorithms to predict economic recession. *Journal of Risk and Financial Management*, 17(9), 387. \[[journal](https://doi.org/10.3390/jrfm17090387)\]
+- **Omolo, L. O.** (2024). *Applying machine learning algorithms to predict economic recession* \[Master's thesis, Youngstown State University\]. OhioLINK ETD.

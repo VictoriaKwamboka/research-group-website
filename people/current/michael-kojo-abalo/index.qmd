@@ -1,0 +1,42 @@
+---
+title: "Michael Kojo Abalo"
+subtitle: "PhD Student"
+lastname: "Kojo Abalo"
+started: "2024"
+ended: ""
+image: "photo.jpeg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/michael-abalo-427104211/
+---
+
+## Research
+
+Michael uses deep learning to detect bovine pinkeye in cattle and compares strategies for handling class imbalance; he presented this work at the 2026 Joint Statistical Meetings. His earlier research, co-supervised by Dr. Jameson Brennan at South Dakota State University, modeled forage quantity and quality from remote sensing data and machine learning to help producers set stocking rates, track long-term vegetation trends, and manage pastures. He presented it at the 2025 Joint Statistical Meetings and the 2025 U.S. Precision Livestock Farming Conference.
+
+## Education
+
+- **PhD in Data Science**, Bowling Green State University (2025–present); began his PhD in Computational Science and Statistics at South Dakota State University (2024–2025)
+- **MS in Statistics**, South Dakota State University (2024)
+- **BS in Statistics**, University of Cape Coast (2020)
+
+## Previous roles and internships
+
+- **Graduate Research Assistant**, Bowling Green State University (2025–present)
+- **Health Care Data Scientist**, COD Health Care, Toledo, Ohio (Summer 2026)
+- **Graduate Research Assistant**, South Dakota State University (2024–2025)
+- **Credit Risk Analyst Intern**, Vervent, Sioux Falls, South Dakota (2023–2024)
+- **Graduate Teaching Assistant**, South Dakota State University (2022–2023)
+- **Research and Teaching Assistant**, Department of Statistics, University of Cape Coast (2020–2022)
+- **Intern**, Ministry of Finance, Ghana (Summer 2019)
+
+## Publications
+
+- **Abalo, M.**, Brennan, J., & Moradi Rekabdarkolaee, H. (2026). Infectious Bovine Pinkeye Detection Using Computer Vision and Imbalance-Aware Learning. *arXiv preprint* arXiv:2609.23714. \[[preprint](https://arxiv.org/abs/2609.23714)\]

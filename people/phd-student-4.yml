@@ -1,8 +1,0 @@
-    - path: "#"
-      image: "/files/images/victoria_pic.jpg"
-      title: "Victoria"
-      lastname: "Kwamboka"
-      subtitle: "PhD Student"
-      categories: [PhD Student]
-      started: "[2024]"
-      ended: "[Year]"

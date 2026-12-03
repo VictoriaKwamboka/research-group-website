@@ -5,47 +5,191 @@ title-block-banner: false
 css: custom.css
 ---
 
-<!--Include academic icons or buttons-->
-{{< include /files/includes/_academic.qmd >}}
+## Journal Articles and Preprints
 
-## Selected Works
+### 2026
+
+**Kwamboka, V.**, Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & **Moradi Rekabdarkolaee, H.** (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. *Vadose Zone Journal*, 25(4), e70131. \[[journal](https://doi.org/10.1002/vzj2.70131)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/vzj2.70131" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+**Peter, J.**, Li, M., Brennan, J., Menendez, H., & **Moradi Rekabdarkolaee, H.** (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. *Journal of Animal Science*, 104, skaf439. \[[journal](https://doi.org/10.1093/jas/skaf439)\] <span class="__dimensions_badge_embed__" data-doi="10.1093/jas/skaf439" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+**Agyapong, P.**, Longacre, L., Brooks, P., **Moradi Rekabdarkolaee, H.**, Ngorsuraches, S., O’Connor, A., Michael, S., & Varilek, B. M. (2026). The Association of Social Determinants of Health on Mortality among Adults with End-Stage Kidney Disease: a Systematic Review and Meta-Analysis. *Journal of Racial and Ethnic Health Disparities*. \[[journal](https://doi.org/10.1007/s40615-026-02920-4)\] <span class="__dimensions_badge_embed__" data-doi="10.1007/s40615-026-02920-4" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+**Moradi Rekabdarkolaee, H.**, Longacre, L. E., Isaacson, M. J., & Varilek, B. M. (2026). Hospice Referral Rate Disparities of American Indian/Alaska Native Kidney Transplant Recipients with End-Stage Kidney Disease: A Retrospective Cohort Analysis. *American Journal of Hospice and Palliative Medicine*, 43(3), 249–256. \[[journal](https://doi.org/10.1177/10499091251315419)\] <span class="__dimensions_badge_embed__" data-doi="10.1177/10499091251315419" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Giefer, C., Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\] <span class="__dimensions_badge_embed__" data-doi="10.1007/s40065-025-00505-3" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Cox, B., Varilek, B. M., Mehan, S., & **Moradi Rekabdarkolaee, H.** (2026). The impact of agricultural pesticides on cancer prevalence in Midwest, United States. *Discover Public Health*, 23(1), 1805. \[[journal](https://doi.org/10.1186/s12982-026-03154-9)\] <span class="__dimensions_badge_embed__" data-doi="10.1186/s12982-026-03154-9" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Menendez III, H. M., Chang, Y., Palmer, E., La Manna, F., Moreno, E. R. V., Parsons, I., Turner, B. L., **Moradi Rekabdarkolaee, H.**, Husmann, A. L., & Tedeschi, L. O. (2026). ASAS-NANP SYMPOSIUM: mathematical modeling in animal nutrition: the importance of animal science flight simulators to enhance the competitiveness and sustainability of livestock production. *Journal of Animal Science*, 104, skaf440. \[[journal](https://doi.org/10.1093/jas/skaf440)\] <span class="__dimensions_badge_embed__" data-doi="10.1093/jas/skaf440" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Mollman, S., Dowling, T., Woolridge, P., Hillmer, J., Odom, J., Bakitas, M., **Moradi Rekabdarkolaee, H.**, & Varilek, B. M. (2026). A descriptive study of cancer care experiences and burden of rural South Dakotans. *Palliative Care and Social Practice*, 20, 26323524261438152. \[[journal](https://doi.org/10.1177/26323524261438152)\] <span class="__dimensions_badge_embed__" data-doi="10.1177/26323524261438152" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Lamichhane, M., Mehan, S., Mankin, K. R., Trooien, T., Maimaitijiang, M., & **Moradi Rekabdarkolaee, H.** (2026). Explainable machine learning reveals water-related drivers of sub-field dryland wheat yield variability. *European Journal of Agronomy*, 181, 128296. \[[journal](https://doi.org/10.1016/j.eja.2026.128296)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.eja.2026.128296" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Spors, A., Michael, S., Brooks, P., Varilek, B., Ngorsuraches, S., & **Moradi Rekabdarkolaee, H.** (2026). Estimation of Area Deprivation Index Rankings in South Dakota Using Spatiotemporal Change of Support Method. *Statistics and Public Policy*, 13(1), 2704953. \[[journal](https://doi.org/10.1080/2330443x.2026.2704953)\] <span class="__dimensions_badge_embed__" data-doi="10.1080/2330443x.2026.2704953" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Smith, A., Donelan, M., **Moradi Rekabdarkolaee, H.**, Brooks, P., Varilek, B. M., Ngorsuraches, S., Schrier, J., Dell, A., & Michael, S. (2026). The prediction of all-cause mortality in end-stage kidney disease patients using social determinants of health: A machine learning framework. *Informatics in Medicine Unlocked*, 64, 101779. \[[journal](https://doi.org/10.1016/j.imu.2026.101779)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.imu.2026.101779" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Aslami, P., Aryal, T., Bhujel, N., **Moradi Rekabdarkolaee, H.**, Wang, Z., & Hansen, T. M. (2026). Reinforcement Learning‐Based Fast Frequency Response Using Energy Storage for Remote Microgrids. *IET Energy Systems Integration*, 8(1), e70030. \[[journal](https://doi.org/10.1049/esi2.70030)\] <span class="__dimensions_badge_embed__" data-doi="10.1049/esi2.70030" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Asiedu, S. T., Wang, Z., **Moradi Rekabdarkolaee, H.**, & Hansen, T. M. (2026). Time-Coupled Optimal Power Flow Incorporating DER Volt–VAR Dynamics for Voltage Recovery and Stability. *2026 IEEE Green Technologies Conference (GreenTech)*, 1–6. \[[conference](https://doi.org/10.1109/greentech68285.2026.11471562)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/greentech68285.2026.11471562" data-style="large_rectangle"></span>
+
+### 2025
+
+Ahlersmeyer, A., Clay, D., Kovács, P., Osterloh, K., **Moradi Rekabdarkolaee, H.**, & Clark, J. (2025). Relationships among soil test potassium forms influenced by clay mineralogy. *Soil Science Society of America Journal*, 89(1), e70015. \[[journal](https://doi.org/10.1002/saj2.70015)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/saj2.70015" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Varilek, B. M., Isaacson, M. J., & **Moradi Rekabdarkolaee, H.** (2025). Evaluating Disparities in End-Stage Kidney Disease Survival Among American Indian/Alaska Native Persons with Diabetes. *Journal of Racial and Ethnic Health Disparities*, 12(6), 3733–3743. \[[journal](https://doi.org/10.1007/s40615-024-02173-z)\] <span class="__dimensions_badge_embed__" data-doi="10.1007/s40615-024-02173-z" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Asiedu, S. T., Aryal, T., Suvedi, A., Wang, Z., **Moradi Rekabdarkolaee, H.**, & Hansen, T. M. (2025). A Review of Dynamic Constraint Integration Into Steady-State Power System Optimization Models for IBR-Dominated Systems. *IEEE Access*, 13, 202665–202699. \[[journal](https://doi.org/10.1109/access.2025.3636078)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/access.2025.3636078" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Suvedi, A., Asiedu, S. T., **Moradi Rekabdarkolaee, H.**, Hansen, T. M., & Guruwacharya, N. (2025). Grid Support Capacity Estimation of DERs using Spatiotemporally Downscaled Solar Irradiance. *2025 57th North American Power Symposium (NAPS)*, 1–6. \[[conference](https://doi.org/10.1109/naps66256.2025.11272204)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/naps66256.2025.11272204" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Meyer, N., Donelan, M., **Moradi Rekabdarkolaee, H.**, Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Estimating Short-Term and Long-Term Survival for Patients With Kidney Failure Using a Mixture Survival Model. *Kidney Medicine*, 8(3), 101232. \[[journal](https://doi.org/10.1016/j.xkme.2025.101232)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.xkme.2025.101232" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Asiedu, S., Suvedi, A., Wang, Z., **Moradi Rekabdarkolaee, H.**, & Hansen, T. (2025). Spatiotemporal Downscaling Model for Solar Irradiance Forecast Using Nearest-Neighbor Random Forest and Gaussian Process. *Energies*, 18(10), 2447. \[[journal](https://doi.org/10.3390/en18102447)\] <span class="__dimensions_badge_embed__" data-doi="10.3390/en18102447" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Aryal, T., Aslami, P., Bhujel, N., **Moradi Rekabdarkolaee, H.**, Fu, K., Wang, Z., & Hansen, T. M. (2025). Active Learning of Microgrid Frequency Dynamics Using Neural Ordinary Differential Equations. *IET Energy Systems Integration*, 7(1), e70020. \[[journal](https://doi.org/10.1049/esi2.70020)\] <span class="__dimensions_badge_embed__" data-doi="10.1049/esi2.70020" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+**Peter, J.**, Suvedi, A., Hansen, T. M., & **Moradi Rekabdarkolaee, H.** (2025). Forecasting and Downscaling Solar Irradiance using Transformer Models. *2025 IEEE Kiel PowerTech*, 1–6. \[[conference](https://doi.org/10.1109/powertech59965.2025.11180240)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/powertech59965.2025.11180240" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+**Peter, J.**, Hansen, T. M., & **Moradi Rekabdarkolaee, H.** (2025). Downscaling and Forecasting Solar Irradiance with RNN, LSTM, and Transformer Models. *2025 57th North American Power Symposium (NAPS)*, 1–6. \[[conference](https://doi.org/10.1109/naps66256.2025.11272413)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/naps66256.2025.11272413" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Nyaupane, S. K., Asiedu, S. T., Suvedi, A., Hansen, T. M., & **Moradi Rekabdarkolaee, H.** (2025). NN-XGBoost: Nearest-Neighbor eXtreme Gradient Boosting for Temporal Downscaling and Prediction. *2025 IEEE Kiel PowerTech*, 1–6. \[[conference](https://doi.org/10.1109/powertech59965.2025.11180579)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/powertech59965.2025.11180579" data-style="large_rectangle"></span>
 
 ### 2024
 
-Joshi, D.R., Clay, S.A., Sharma, P., **Moradi Rekabdarkolaee, H.**, Kharel, T., Rizzo, D.M., Thapa, R., & Clay, D.E. (2024). Artificial intelligence and satellite-based remote sensing can be used to predict soybean (*Glycine max*) yield. *Agronomy Journal*, 116(3), 917–930. \[[journal](https://doi.org/10.1002/agj2.21473)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21473" data-style="large_rectangle"></span>
+May, P., & **Moradi Rekabdarkolaee, H.** (2024). Dimension reduction for spatial regression: Spatial predictor envelope. *Spatial Statistics*, 61, 100838. \[[journal](https://doi.org/10.1016/j.spasta.2024.100838)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.spasta.2024.100838" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
-Zhan, Y., **Wang, P.**, Zhan, Y., et al. (2024). Clustering of lifestyle risk factors in relation to suicidal thoughts and behaviors in young adolescents: a cross-national study of 45 low- and middle-income countries. *BMC Global and Public Health*, 2(1), 24. \[[journal](https://doi.org/10.1186/s44263-024-00055-4)\] <span class="__dimensions_badge_embed__" data-doi="10.1186/s44263-024-00055-4" data-style="large_rectangle"></span>
+Fischer, R. J., **Moradi Rekabdarkolaee, H.**, Joshi, D. R., Clay, D. E., & Clay, S. A. (2024). Soybean prediction using computationally efficient Bayesian spatial regression models and satellite imagery. *Agronomy Journal*, 116(6), 2841–2849. \[[journal](https://doi.org/10.1002/agj2.21670)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21670" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
-Yang, L., **Wang, P.**, & Chen, J. (2024). 2dGBH: Two-dimensional group Benjamini–Hochberg procedure for false discovery rate control in two-way multiple testing of genomic data. *Bioinformatics*, 40(2), btae035. \[[journal](https://doi.org/10.1093/bioinformatics/btae035)\] <span class="__dimensions_badge_embed__" data-doi="10.1093/bioinformatics/btae035" data-style="large_rectangle"></span>
+Joshi, D. R., Clay, S. A., Sharma, P., **Moradi Rekabdarkolaee, H.**, Kharel, T., Rizzo, D. M., Thapa, R., & Clay, D. E. (2024). Artificial intelligence and satellite‐based remote sensing can be used to predict soybean (*Glycine max*) yield. *Agronomy Journal*, 116(3), 917–930. \[[journal](https://doi.org/10.1002/agj2.21473)\] <span class="__dimensions_badge_embed__" data-doi="10.1002/agj2.21473" data-style="large_rectangle"></span>
 
 <center><hr style="width:50%"></center>
 
-Weng, J., Ke, C., & **Wang, P.** (2024). Sparse Fréchet sufficient dimension reduction via nonconvex optimization. *CPAL*, 39–53. \[[conference](#)\]
+Poudel, B., Guruwacharya, N., Subedi, S., Tamrakar, U., Wilches-Bernal, F., **Moradi Rekabdarkolaee, H.**, Hansen, T. M., & Tonkoski, R. (2024). Experimentation in Exploring Photovoltaic Inverter Dynamics Under Different Irradiance Levels Through a Data-Driven Approach. *IEEE Access*, 12, 164137–164150. \[[journal](https://doi.org/10.1109/ACCESS.2024.3488493)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/ACCESS.2024.3488493" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Rauniyar, M., Bhujel, N., Aryal, T., Cicilio, P., Tamrakar, U., Fourney, R., **Moradi Rekabdarkolaee, H.**, Shirazi, M., Hansen, T. M., & Tonkoski, R. (2024). Experimental Validation of a Diesel Genset Frequency Dynamics Model for Use in Remote Area Power Systems. *IEEE Access*, 12, 86319–86332. \[[journal](https://doi.org/10.1109/access.2024.3413788)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/access.2024.3413788" data-style="large_rectangle"></span>
 
 ### 2023
 
-Subedi, S., Poudel, B., Aslami, P., Fourney, R., **Moradi Rekabdarkolaee, H.**, Tonkoski, R., & Hansen, T.M. (2023). Automated data-driven model extraction and validation of inverter dynamics with grid support function. *e-Prime – Advances in Electrical Engineering, Electronics and Energy*, 6, 100365. \[[journal](https://doi.org/10.1016/j.prime.2023.100365)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.prime.2023.100365" data-style="large_rectangle"></span>
-
-<center><hr style="width:50%"></center>
-
-Zhan, Y., Ruan, X., **Wang, P.**, et al. (2023). Causal effects of modifiable behaviors on prostate cancer in Europeans and East Asians: a comprehensive Mendelian randomization study. *Biology*, 12(5), 673. \[[journal](https://doi.org/10.3390/biology12050673)\] <span class="__dimensions_badge_embed__" data-doi="10.3390/biology12050673" data-style="large_rectangle"></span>
+Subedi, S., Poudel, B., Aslami, P., Fourney, R., **Moradi Rekabdarkolaee, H.**, Tonkoski, R., & Hansen, T. M. (2023). Automated Data–Driven Model Extraction and Validation of Inverter Dynamics with Grid Support Function. *e-Prime - Advances in Electrical Engineering, Electronics and Energy*, 6, 100365. \[[journal](https://doi.org/10.1016/j.prime.2023.100365)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.prime.2023.100365" data-style="large_rectangle"></span>
 
 ### 2022
 
-Poudel, B., Aslami, P., Aryal, T., Bhujel, N., Rai, A., Rauniyar, M., **Moradi Rekabdarkolaee, H.**, Tamrakar, U., Hansen, T.M., & Tonkoski, R. (2022). Comparative analysis of state and parameter estimation techniques for power system frequency dynamics. *2022 International Symposium on Power Electronics, Electrical Drives, Automation and Motion (SPEEDAM)*, 754–761. \[[conference](https://doi.org/10.1109/SPEEDAM53979.2022.9842272)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/SPEEDAM53979.2022.9842272" data-style="large_rectangle"></span>
+May, P., Biesecker, M., & **Moradi Rekabdarkolaee, H.** (2022). Response envelopes for linear coregionalization models. *Journal of Multivariate Analysis*, 192, 105015. \[[journal](https://doi.org/10.1016/j.jmva.2022.105015)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.jmva.2022.105015" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Koparan, M. H., **Moradi Rekabdarkolaee, H.**, Sood, K., Westhoff, S. M., Reese, C. L., & Malo, D. D. (2022). Estimating soil organic carbon levels in cultivated soils from satellite image using parametric and data-driven methods. *International Journal of Remote Sensing*, 43(9), 3429–3449. \[[journal](https://doi.org/10.1080/01431161.2022.2093144)\] <span class="__dimensions_badge_embed__" data-doi="10.1080/01431161.2022.2093144" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Poudel, B., Aslami, P., Aryal, T., Bhujel, N., Rai, A., Rauniyar, M., **Moradi Rekabdarkolaee, H.**, Tamrakar, U., Hansen, T. M., & Tonkoski, R. (2022). Comparative Analysis of State and Parameter Estimation Techniques for Power System Frequency Dynamics. *2022 International Symposium on Power Electronics, Electrical Drives, Automation and Motion (SPEEDAM)*, 754–761. \[[conference](https://doi.org/10.1109/SPEEDAM53979.2022.9842272)\] <span class="__dimensions_badge_embed__" data-doi="10.1109/SPEEDAM53979.2022.9842272" data-style="large_rectangle"></span>
+
+### 2021
+
+Shafie, K., Faridrohani, M. R., Noorbaloochi, S., & **Moradi Rekabdarkolaee, H.** (2021). A Global Bayes Factor for Observations on an Infinite-Dimensional Hilbert Space, Applied to Signal Detection in fMRI. *Austrian Journal of Statistics*, 50(3), 66–76. \[[journal](https://doi.org/10.17713/ajs.v50i3.1050)\] <span class="__dimensions_badge_embed__" data-doi="10.17713/ajs.v50i3.1050" data-style="large_rectangle"></span>
 
 ### 2020
 
-**Moradi Rekabdarkolaee, H.**, Wang, Q., Naji, Z., & Fuente, M. (2020). New parsimonious multivariate spatial model. *Statistica Sinica*, 30(3), 1583–1604. \[[journal](https://www-jstor-org.ezproxy.bgsu.edu/stable/26968942)\] <span class="__dimensions_badge_embed__" data-doi="10.5705/ss.202017.0455" data-style="large_rectangle"></span>
+**Moradi Rekabdarkolaee, H.**, Wang, Q., Naji, Z., & Fuentes, M. (2020). New Parsimonious Multivariate Spatial Model: Spatial Envelope. *Statistica Sinica*, 30(3), 1583–1604. \[[journal](https://doi.org/10.5705/ss.202017.0455)\] \[[code](https://github.com/hosseinmoradi100/spenve)\] <span class="__dimensions_badge_embed__" data-doi="10.5705/ss.202017.0455" data-style="large_rectangle"></span>
+
+<center><hr style="width:50%"></center>
+
+Rogen, A. J., & **Moradi Rekabdarkolaee, H.** (2020). Retrospective review of cataract surgery outcomes in Miniature Schnauzers. *Veterinary Ophthalmology*, 23(3), 552–559. \[[journal](https://doi.org/10.1111/vop.12756)\] <span class="__dimensions_badge_embed__" data-doi="10.1111/vop.12756" data-style="large_rectangle"></span>
 
 ### 2019
 
 Zadehbagheri, F., Hosseini, E., Bagheri-Hosseinabadi, Z., **Moradi Rekabdarkolaee, H.**, & Sadeghi, I. (2019). Profiling of miRNAs in serum of children with attention-deficit hyperactivity disorder shows significant alterations. *Journal of Psychiatric Research*, 109, 185–192. \[[journal](https://doi.org/10.1016/j.jpsychires.2018.12.013)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.jpsychires.2018.12.013" data-style="large_rectangle"></span>
 
+### 2017
+
+**Moradi Rekabdarkolaee, H.**, & Wang, Q. (2017). Variable selection through adaptive MAVE. *Statistics & Probability Letters*, 128, 44–51. \[[journal](https://doi.org/10.1016/j.spl.2017.04.012)\] <span class="__dimensions_badge_embed__" data-doi="10.1016/j.spl.2017.04.012" data-style="large_rectangle"></span>
+
+### 2015
+
+Hassamal, S., Fernandez, A., **Moradi Rekabdarkolaee, H.**, & Pandurangi, A. (2015). QTc Prolongation in Veterans With Heroin Dependence on Methadone Maintenance Treatment. *International Journal of High Risk Behaviors and Addiction*, 4(2). \[[journal](https://doi.org/10.5812/ijhrba.4(2)2015.23819)\] <span class="__dimensions_badge_embed__" data-doi="10.5812/ijhrba.4(2)2015.23819" data-style="large_rectangle"></span>
+
+::: {.more-link}
+[See more on Google Scholar](https://scholar.google.com/citations?hl=en&user=K95emBkAAAAJ&view_op=list_works&sortby=pubdate){target="_blank"}
+:::
+
+### Preprints
+
+**Peter, J.**, Hansen, T. M., & **Moradi Rekabdarkolaee, H.** (2026). RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling. *arXiv preprint* arXiv:2611.03738. \[[preprint](https://arxiv.org/abs/2611.03738)\]
+
+<center><hr style="width:50%"></center>
+
+**Abalo, M.**, Brennan, J., & **Moradi Rekabdarkolaee, H.** (2026). Infectious Bovine Pinkeye Detection Using Computer Vision and Imbalance-Aware Learning. *arXiv preprint* arXiv:2609.23714. \[[preprint](https://arxiv.org/abs/2609.23714)\]
+
+<center><hr style="width:50%"></center>
+
+Naji, Z., Fuentes, M., Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Bayesian Tensor Regression for Neuroimaging Data. *arXiv preprint* arXiv:2609.27880. \[[preprint](https://arxiv.org/abs/2609.27880)\]
+
+<center><hr style="width:50%"></center>
+
+Arya, S., Soale, A.-N., & **Moradi Rekabdarkolaee, H.** (2026). Near-Optimal Nitrogen Recommendations for Precision Agriculture via Sequential Screening and Hierarchical Refinement. *arXiv preprint* arXiv:2606.31661. \[[preprint](https://arxiv.org/abs/2606.31661)\]
+
+<center><hr style="width:50%"></center>
+
+Varilek, B. M., Longacre, L. E., Shokoohi, F., Shade, M. Y., Ravipati, P., & **Moradi Rekabdarkolaee, H.** (2026). Predicting Hospice Use Among American Indian/Alaska Native Persons with End-Stage Kidney Disease. \[[preprint](https://doi.org/10.64898/2026.02.04.26345555)\]
+
+<center><hr style="width:50%"></center>
+
+Asiedu, S. T., Aryal, T., Wang, Z., **Moradi Rekabdarkolaee, H.**, & Hansen, T. M. (2025). Computationally Efficient Spline-Based Modeling of DER Dynamics for Voltage Stability in Active Distribution Networks. *arXiv preprint* arXiv:2511.04917. \[[preprint](https://arxiv.org/abs/2511.04917)\]
+
+<center><hr style="width:50%"></center>
+
+Meyer, N., **Moradi Rekabdarkolaee, H.**, Varilek, B. M., Ngorsuraches, S., Brooks, P., Schrier, J., & Michael, S. (2025). Development and Validation of Survival Scores and the Assessment of Spatial Trends in End-Stage Kidney Disease Outcomes. \[[preprint](https://doi.org/10.21203/rs.3.rs-6523746/v1)\]
 
 <!--Include social share buttons-->
 

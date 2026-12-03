@@ -1,0 +1,53 @@
+---
+title: "Research"
+subtitle: "Methods, applications, funding and recognition"
+description-meta: "Research areas, funded projects and honors of Hossein Moradi Rekabdarkolaee"
+title-block-banner: false
+toc: false
+body-classes: wide-page
+---
+
+::::: {.column-page}
+
+## Research areas
+
+<div class="tags"><span>Dimension Reduction and Variable Selection</span><span>Multivariate Statistics</span><span>Spatial and Spatiotemporal Statistics</span><span>Functional Data Analysis</span><span>Big Data</span><span>Machine Learning</span><span>Environmental Data</span><span>Electrical Data</span><span>Public Health</span><span>Brain Imaging</span></div>
+
+```{=html}
+<div class="area-grid">
+<div class="area-card"><i class="bi bi-diagram-3"></i><h3>Dimension reduction for dependent data</h3><p>Envelope models and sufficient dimension reduction for spatially correlated responses and predictors, and variable selection.</p></div>
+<div class="area-card"><i class="bi bi-flower1"></i><h3>Precision agriculture and livestock</h3><p>Crop and forage yield, soil moisture and soil carbon from satellite imagery, and deep learning for livestock health.</p></div>
+<div class="area-card"><i class="bi bi-heart-pulse"></i><h3>Health disparities</h3><p>Survival and machine learning models for end-stage kidney disease, cancer screening and palliative care.</p></div>
+<div class="area-card"><i class="bi bi-lightning-charge"></i><h3>Power systems</h3><p>Data-driven models of grid dynamics, and forecasting and downscaling solar irradiance.</p></div>
+</div>
+```
+
+## Selected funded projects
+
+- **Developing explainable machine learning and computational methods for identifying geographic and racial disparities in end-stage renal disease.** National Institutes of Health (2023–2024).
+- **Collaborative Research: RII Track-2 FEC: STORM: Data-Driven Approaches for Secure Electric Grids in Communities Disproportionately Impacted by Climate Change.** National Science Foundation (2023–2027).
+- **Development and Validation of Models to Assess Dynamic Response of Converter-Dominated Power Systems across Multiple Spatiotemporal Scales.** U.S. Department of Energy, EPSCoR; lead institution University of Alaska Fairbanks (2019–2025, including renewals).
+- **DSFAS-AI: Leveraging data science, remote sensing, and open source tools to inform grassland management decisions for livestock producers.** U.S. Department of Agriculture (2022–2026).
+- **Climate-Smart Commodities: GEVO Conservation Practice Adoption.** U.S. Department of Agriculture (2023–2027).
+- **Pre-pubertal replacement gilt selection through biological indicators.** USDA National Institute of Food and Agriculture (2021–2026).
+- **Palliative Care Use Among American Indians and Alaska Natives with End-Stage Renal Disease Caused by Diabetes.** National Institutes of Health (2023–2024).
+- **Assessment of Vaccine Decision-Making Factors.** South Dakota Department of Health Immunization Program (2024).
+
+## Honors and awards
+
+- **Outstanding Early-Career Researcher Award**, Jerome J. Lohr College of Engineering, South Dakota State University (2024)
+- **Editor's Pick**, *Plant Health Progress*, Vol. 24, No. 1 (2023)
+- **Mike Kutner Best Faculty Poster Presentation Award**, SRCOS Summer Research Conference (2019, 2022, 2023)
+- **Kutner/ASA Junior Faculty Travel Award**, SRCOS Summer Research Conference (2017–2019, 2021–2023)
+- **Travel Award for visiting NCAR**, funded by STATMOS (2017)
+- **Best Oral Presentation Award**, Virginia Academy of Science (2015, 2016)
+
+## Software
+
+- [**spenve**](https://github.com/hosseinmoradi100/spenve){target="_blank"}: R code for the spatial envelope method (*Statistica Sinica*, 2020)
+
+## Professional memberships
+
+American Statistical Association (ASA) · International Society for Bayesian Analysis (ISBA)
+
+:::::

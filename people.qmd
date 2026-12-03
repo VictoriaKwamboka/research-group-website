@@ -1,54 +1,31 @@
 ---
-title: "People"
-subtitle: "Who we are"
-#image: files/group.jpeg
+title: "Research Group"
+subtitle: "Students advised by Hossein Moradi Rekabdarkolaee"
 page-layout: full
-listing:  #an example of listing external links
-#  template: item-default-external.ejs
-- id: lab-member
-  sort: "lastname asc"
+# To add someone, copy a person's folder in people/current/ (or people/alumni/), rename it, and edit index.qmd and the photo.
+# Every folder there is listed automatically, and each card links to that person's profile page.
+listing:
+- id: current-students
+  contents: "people/current/*/index.qmd"
+  sort: "title asc"
   type: grid
   fields: [image, title, subtitle]
   grid-item-align: center
   grid-columns: 4
   image-height: 200px
-  categories: true
-#  sort-ui: true
-#  filter-ui: true
-  contents: 
-    - /people/pi.yml  # Use individual files here as you may use each person at different occasions such as events, news.
-    - /people/pi2.yml  
-    - /people/phd-student.yml
-    - /people/phd-student-2.yml
-    - /people/phd-student-3.yml
-    - /people/phd-student-4.yml
-    - /people/masters-student.yml
-    - /people/masters-student-2.yml
-    - /people/masters-student-3.yml
-    - /people/masters-student-4.yml
-    - /people/undergraduate-student.yml
 
-- id: lab-alumni
+- id: past-students
+  contents: "people/alumni/*/index.qmd"
   sort: "lastname asc"
   type: table
-  fields: [image, title, subtitle, started, ended]
-  grid-item-align: center  
-  grid-columns: 4
+  fields: [image, title, subtitle, position, started, ended]
   image-height: 25px
-  field-display-names: 
+  field-display-names:
       title: "Name"
       subtitle: "Role"
+      position: "Current position"
       started: "Started"
       ended: "Ended"
-#  categories: true
-#  sort-ui: true
-#  filter-ui: true
-  contents: 
-    - /people/phd-alumni.yml
-    - /people/masters-alumni.yml
-    - /people/undergraduate-alumni.yml
-
- 
 
 page-navigation: false
 title-block-banner: false
@@ -59,15 +36,12 @@ format:
     link-external-newwindow: true
 ---
 
+## Current Students
 
-## Team
-
-:::{#lab-member}
+:::{#current-students}
 :::
 
+## Past Students
 
-## Alumni
-
-:::{#lab-alumni}
+:::{#past-students}
 :::
-

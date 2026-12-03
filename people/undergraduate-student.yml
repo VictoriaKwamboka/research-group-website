@@ -1,8 +1,7 @@
     - path: "#"
       image: "/files/profiles/profile5.svg"
-      title: "Tyler"
+      title: "Tyler Brayden Collier"
       lastname: "Brayden Collier"
       subtitle: "Undergraduate Student"
       categories: [Undergraduate Student]
-      started: "[2024]"
-      ended: "[Year]"
+      started: "2024"

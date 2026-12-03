@@ -1,8 +1,7 @@
     - path: "#"
       image: "/files/profiles/profile3.svg"
-      title: "Emmanuel"
+      title: "Emmanuel Agbeli"
       lastname: "Agbeli"
       subtitle: "Masters Student"
       categories: [Masters Student]
-      started: "[2024]"
-      ended: "[Year]"
+      started: "2024"

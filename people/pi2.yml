@@ -1,6 +1,0 @@
-    - path: "#"
-      image: "/files/images/pei_bgsu_image.jpg"
-      title: "Pei"
-      lastname: "Wang"
-      subtitle: "Faculty"
-      categories: [Advisor]

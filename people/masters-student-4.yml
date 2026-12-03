@@ -1,8 +1,7 @@
     - path: "#"
       image: "/files/profiles/profile3.svg"
-      title: "Josh"
+      title: "Josh Steven Barto"
       lastname: "Steven Barto"
       subtitle: "Masters Student"
       categories: [Masters Student]
-      started: "[2025]"
-      ended: "[Year]"
+      started: "2025"

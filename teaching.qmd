@@ -1,65 +1,35 @@
 ---
 title: "Teaching"
-subtitle: "Courses I teach"
+subtitle: "Courses, workshops and teaching materials"
 title-block-banner: false
+toc: false
 ---
 
+## Fall 2026
 
-## [Course 1 Name]
+```{=html}
+<div class="course-row"><span class="course-code">DATA 7440</span><div class="course-info"><strong>Advanced Topics in Data Mining</strong><small>Fall 2026 · Bowling Green State University · graduate course in the Ph.D. in Data Science program</small></div></div>
+<div class="course-row"><span class="course-code">BA 1600</span><div class="course-info"><strong>Business Mathematics and Computational Calculus</strong><small>Fall 2026 · Bowling Green State University · two sections</small></div></div>
+```
 
-::: {.grid}
+## Course materials
 
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder1.svg)
+Courses and workshops he taught at South Dakota State University (2018–2025). The lecture notes are freely available on GitHub.
 
-:::
+### STAT 460/560: Time Series Analysis
 
-::: {.g-col-12 .g-col-md-10}
+An introduction to the concepts, methods and applications of time series analysis, covering trend models, ARMA and ARIMA models, model specification, parameter estimation, model diagnostics, forecasting, seasonal models, time series regression and models of heteroscedasticity. The course emphasizes estimation and interpretation, prediction and inference. The notes follow Cryer and Chan, *Time Series Analysis With Applications in R* (2nd ed.), and Shumway and Stoffer, *Time Series Analysis and Its Applications: With R Examples* (4th ed.).
 
-[Semester Year](#), &nbsp; [Semester Year](#)
+{{< fa brands github >}} [Lecture notes](https://github.com/hosseinmoradi100/Time-Series-Analysis){target="_blank"}
 
-[Brief course description.]
+### Regression Models
 
-:::
+Lecture notes on simple and multiple linear regression, nonlinear regression, generalized linear models and regression with autocorrelated data. The notes draw on Kutner, Nachtsheim and Neter, *Applied Linear Regression Models*; Rencher and Schaalje, *Linear Models in Statistics*; Montgomery, Peck and Vining, *Introduction to Linear Regression Analysis*; Myers, *Classical and Modern Regression with Applications*; and Agresti, *Categorical Data Analysis*.
 
-:::
+{{< fa brands github >}} [Lecture notes](https://github.com/hosseinmoradi100/Regression){target="_blank"}
 
+### Workshop: Introduction to Data Analysis with R (Spring 2023)
 
-## [Course 2 Name]
+A hands-on workshop introducing R to graduate students and researchers in the College of Agriculture, Food & Environmental Sciences at South Dakota State University.
 
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder2.svg)
-
-:::
-
-::: {.g-col-12 .g-col-md-10}
-
-[Semester Year](#), &nbsp; [Semester Year](#)
-
-[Brief course description.]
-
-:::
-
-:::
-
-
-## [Course 3 Name]
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-2}
-![](files/images/placeholder3.svg)
-
-:::
-
-::: {.g-col-12 .g-col-md-10}
-
-[Semester Year](#), &nbsp; [Semester Year](#)
-
-[Brief course description.]
-
-:::
-
-:::
+{{< fa brands github >}} [Workshop materials](https://github.com/hosseinmoradi100/Hands-on-Workshop----Introduction-to-Data-Analysis-With-R){target="_blank"}

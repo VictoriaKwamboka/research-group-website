@@ -1,0 +1,47 @@
+---
+title: "Victoria Kwamboka"
+subtitle: "PhD Candidate"
+lastname: "Kwamboka"
+started: "2024"
+ended: ""
+image: "photo.JPG"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/victoriakwamboka/
+    - icon: github
+      text: GitHub
+      href: https://github.com/VictoriaKwamboka
+---
+
+## Research
+
+Victoria works on predictive modeling and forecasting. She is co-advised by Dr. Hossein Moradi Rekabdarkolaee and Dr. Pei Wang. Her published work combines machine learning models through stacking to estimate soil moisture from gravimetric and in-field sensor data. At South Dakota State University she analyzed large-scale housing and mortgage data.
+
+## Education
+
+- **PhD in Data Science**, Bowling Green State University (2025–present)
+- **MS in Statistics**, South Dakota State University (2024)
+- **BS in Applied Statistics**, Masinde Muliro University of Science and Technology (2020), First Class Honours
+
+## Previous roles and internships
+
+- **Graduate Research Assistant**, Bowling Green State University (2025–present)
+- **Quantitative Analyst Program Intern Associate**, Wells Fargo, Charlotte, North Carolina (Summer 2026)
+- **Quantitative Analyst Intern**, Wells Fargo (Summer 2025)
+- **Graduate Research Assistant**, South Dakota State University (2023–2025)
+- **Graduate Teaching Assistant**, South Dakota State University (2022–2023)
+- **Assistant Program Officer and Analyst**, Institute of Economic Affairs Kenya (2021–2022)
+- **Analysis Intern**, Institute of Economic Affairs Kenya (2020–2021)
+- **Intern**, Guaranty Trust Bank Kenya (2019)
+- **Undergraduate Research Assistant**, Kokoha Consultancy, Dar es Salaam (2018)
+
+## Publications
+
+- **Kwamboka, V.**, Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & Moradi Rekabdarkolaee, H. (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. *Vadose Zone Journal*, 25(4), e70131. \[[journal](https://doi.org/10.1002/vzj2.70131)\]

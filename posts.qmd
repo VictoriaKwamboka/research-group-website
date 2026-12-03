@@ -1,4 +1,5 @@
 ---
+draft: true  # template placeholder: not published
 title: "What’s New & Updated"
 subtitle: "Posts about papers, events, news, and more"
 description-meta: "Posts about papers, events, news, and more"

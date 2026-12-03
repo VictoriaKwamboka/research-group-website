@@ -1,0 +1,44 @@
+---
+title: "Jesto Peter"
+subtitle: "PhD Student"
+lastname: "Peter"
+started: "2024"
+ended: ""
+image: "photo.jpeg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jestopeter05/
+---
+
+## Research
+
+Jesto develops transformer-based deep learning models for forecasting and spatially downscaling solar irradiance, for use in renewable energy and power systems. He is co-advised by Dr. Timothy Hansen. He presented this work at the 2025 North American Power Symposium and at the 2026 Joint Statistical Meetings, where his talk was "A Resolution-Adaptive Transformer for Solar Irradiance Forecasting." He also works on time series and machine learning methods for livestock production.
+
+## Education
+
+- **PhD in Data Science**, Bowling Green State University (2025–present); began his PhD in Statistics and Data Science at South Dakota State University (2024–2025)
+- **MS in Statistics**, Christ University, Bangalore (2024)
+- **BS in Mathematics**, Loyola College (2022)
+
+## Previous roles and internships
+
+- **Data Science Intern**, SDSU West River Research and Extension, Rapid City, South Dakota (2026–present)
+- **Data Scientist**, Department of Animal Science, South Dakota State University (2026–present)
+- **Graduate Research Assistant**, Bowling Green State University (2025–present)
+- **Graduate Research Assistant**, Statistical Consulting Center, South Dakota State University (2024–2025)
+- **Software Engineering Specialist** and **Software Developer Intern**, Flexiapps Solutions, Bengaluru (2024)
+- **Research Intern**, ISRO Telemetry, Tracking and Command Network (ISTRAC), Bengaluru (Summer 2023): forecasting the 25th solar cycle with neural networks
+
+## Publications
+
+- **Peter, J.**, Hansen, T. M., & Moradi Rekabdarkolaee, H. (2026). RATSIFT: Resolution-Adaptive Transformer for Solar Irradiance Forecasting and Temporal Downscaling. *arXiv preprint* arXiv:2611.03738. \[[preprint](https://arxiv.org/abs/2611.03738)\]
+- **Peter, J.**, Li, M., Brennan, J., Menendez, H., & Moradi Rekabdarkolaee, H. (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. *Journal of Animal Science*, 104, skaf439. \[[journal](https://doi.org/10.1093/jas/skaf439)\]
+- **Peter, J.**, Suvedi, A., Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Forecasting and downscaling solar irradiance using transformer models. *2025 IEEE Kiel PowerTech*, 1–6. \[[conference](https://doi.org/10.1109/powertech59965.2025.11180240)\]
+- **Peter, J.**, Hansen, T. M., & Moradi Rekabdarkolaee, H. (2025). Downscaling and forecasting solar irradiance with RNN, LSTM, and transformer models. *2025 57th North American Power Symposium (NAPS)*, 1–6. \[[conference](https://doi.org/10.1109/naps66256.2025.11272413)\]

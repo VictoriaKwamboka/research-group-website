@@ -1,98 +1,120 @@
 ---
-title: "Research Group Name"
-description-meta: "Your Research Group Description"
-page-navigation: false
-toc: false
+pagetitle: "Hossein Moradi Rekabdarkolaee, Ph.D."
+description-meta: "Hossein Moradi Rekabdarkolaee, Ph.D., Associate Professor and Novak Family Professor in Data Science at Bowling Green State University, and his research group."
 page-layout: full
+toc: false
+title-block-banner: false
 
 listing:
-  - id: recent-posts
-    contents:
-      - posts
-      - posts/post-links.yml
-    exclude:
-      title: ""
+  - id: group-students
+    contents: "people/current/*/index.qmd"
+    sort: "title asc"
     type: grid
-    max-items: 3
-    page-size: 3
-    fields: [image, date, title, subtitle]
-    max-description-length: 75
-    sort:
-      - "date desc"
-      - "title asc"
+    fields: [image, title, subtitle]
+    grid-columns: 3
+    image-height: 280px
 ---
 
-## Group Advisors
-
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-
-:::: {.text-center}
-![](files/images/moradi_bgsu_image.png){width="200px" style="border-radius: 50%;"}
-
-### Hossein Moradi Rekabdarkolaee, Ph.D.
-
-Assistant Professor\
-Department of Business Analytics, Economics and Information Systems\
-Bowling Green State University
-
-[{{< fa envelope >}} Email](mailto:hmrekab@bgsu.edu) &nbsp;
-[{{< fa brands github >}} GitHub](https://github.com/hosseinmoradi100){target="_blank"} &nbsp;
-[{{< ai google-scholar >}} Scholar](https://scholar.google.com/citations?user=K95emBkAAAAJ&hl=en){target="_blank"} &nbsp;
-[{{< ai orcid >}} ORCID](https://orcid.org/0000-0003-3449-4953){target="_blank"}
-
-**Research Interests:** Multivariate Statistics, Sufficient Dimension Reduction, Applications of Machine Learning and AI in Epidemiology and AgriTech, Bayesian Clustering
-
-**Education:**
-
-- PhD, Virginia Commonwealth University
-- MSc, [Your University]
-- BSc, [Your University]
-
-::::
-
+::: {.column-screen .hero-band}
+```{=html}
+<div class="hero-inner">
+<img class="hero-portrait" src="files/images/moradi_bgsu_image.png" alt="Photo of Hossein Moradi Rekabdarkolaee">
+<div class="hero-text">
+<div class="hero-name" role="heading" aria-level="1">Hossein Moradi Rekabdarkolaee</div>
+<p class="hero-role">Associate Professor · Novak Family Professor in Data Science</p>
+<p class="hero-dept">Department of Business Analytics, Economics and Information Systems, Bowling Green State University</p>
+<p class="hero-intro">His group develops statistical and machine learning methods for spatial, environmental, agricultural and health data, from dimension reduction theory to applied collaborations.</p>
+<div class="hero-links">
+<a class="primary" href="mailto:hmrekab@bgsu.edu"><i class="bi bi-envelope"></i> Email</a>
+<a href="https://scholar.google.com/citations?user=K95emBkAAAAJ&amp;hl=en" target="_blank"><i class="ai ai-google-scholar"></i> Google Scholar</a>
+<a href="https://orcid.org/0000-0003-3449-4953" target="_blank"><i class="ai ai-orcid"></i> ORCID</a>
+<a href="https://github.com/hosseinmoradi100" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+</div>
+</div>
+</div>
+```
 :::
 
-<!-- =====================================================
-     SECOND ADVISOR — Remove this entire block to go solo
-     ===================================================== -->
-::: {.g-col-12 .g-col-md-6}
+:::::: {.home-wrap .column-page}
 
-:::: {.text-center}
-![](files/images/pei_bgsu_image.jpg){width="200px" style="border-radius: 50%;"}
+## Biography
 
-### Pei Wang, Ph.D.
+```{=html}
+<div class="bio-grid">
+<div class="bio-text">
+<p>Hossein Moradi Rekabdarkolaee is an associate professor in the Department of Business Analytics, Economics and Information Systems at Bowling Green State University, where he holds the Novak Family Professorship in Data Science. From 2018 to 2025 he was a faculty member in the Department of Mathematics and Statistics at South Dakota State University, where he received the Jerome J. Lohr College of Engineering's Outstanding Early-Career Researcher Award in 2024.</p>
+<p>His methodological work develops dimension reduction, variable selection and envelope models for spatially correlated data. His collaborative work applies statistical and machine learning to crop and forage yield, livestock health, kidney disease and cancer disparities, and the reliability of power grids, with support from NIH, NSF, USDA and the U.S. Department of Energy.</p>
+</div>
+<div class="edu-card">
+<h3>Education</h3>
+<ul>
+<li><strong>Ph.D., Systems Modeling and Analysis</strong><span>Virginia Commonwealth University, 2016</span></li>
+<li><strong>M.S., Operations Research</strong></li>
+<li><strong>M.S., Mathematical Statistics</strong><span>Focus on spatial statistics</span></li>
+<li><strong>B.S., Statistics</strong></li>
+</ul>
+</div>
+</div>
+```
 
-Assistant Professor\
-Department of Business Analytics, Economics and Information Systems\
-Bowling Green State University
+## Research areas
 
-[{{< fa envelope >}} Email](mailto:peiwang@bgsu.edu) &nbsp;
-[{{< fa brands github >}} GitHub](https://github.com/YOUR-USERNAME){target="_blank"} &nbsp;
-[{{< ai google-scholar >}} Scholar](#){target="_blank"}
+```{=html}
+<div class="area-grid">
+<div class="area-card"><i class="bi bi-diagram-3"></i><h3>Dimension reduction</h3><p>Envelope models, sufficient dimension reduction and variable selection for spatially correlated and high-dimensional data.</p></div>
+<div class="area-card"><i class="bi bi-flower1"></i><h3>Agriculture and environment</h3><p>Crop and forage yield, soil moisture and soil carbon from satellite imagery, and deep learning for livestock health.</p></div>
+<div class="area-card"><i class="bi bi-heart-pulse"></i><h3>Public health</h3><p>Survival and machine learning models for end-stage kidney disease, cancer screening and palliative care.</p></div>
+<div class="area-card"><i class="bi bi-lightning-charge"></i><h3>Power systems</h3><p>Data-driven models of grid dynamics, and forecasting and downscaling solar irradiance.</p></div>
+</div>
+```
 
-**Research Interests:** High-dimensional data analysis, Variable selection, Dimension Reduction, Cognitive data analysis
-
-
-**Education:**
-
-- PhD in Statistics, University of Kentuky, 2016-2021
-- MSc in Statistics, University of Texas El Paso, 2014-2016
-- BSc in Information & Computing Science, Zhejiang University of Technology, 2009-2013
-
-::::
-
-:::
-<!-- ============= END SECOND ADVISOR ============= -->
-
-:::
-
-
-## Recent Posts
-Check out the latest &nbsp;[Papers](posts.qmd#category=paper)&nbsp;, &nbsp;[News](posts.qmd#category=news)&nbsp;, &nbsp;[Events](posts.qmd#category=event)&nbsp;, and &nbsp;[More »](/posts.qmd)
-
-:::{#recent-posts}
+::: {.more-link}
+[Funded projects, awards and software](research.qmd)
 :::
 
-<p align="right">[All Posts »](/posts.qmd)</p>
+## Research group
+
+Current graduate students in the group.
+
+::: {#group-students}
+:::
+
+::: {.more-link}
+[Current and past members](people.qmd)
+:::
+
+## Recent publications
+
+::: {.pub-recent}
+- **Kwamboka, V.**, Bhattarai, D., Brugler, S., Clay, D., Joshi, D. R., Kharel, T. P., Peterson, H. M., Kwakye, S., & **Moradi Rekabdarkolaee, H.** (2026). Stacking machine learning models to estimate soil moisture using gravimetric and in‐field sensed data. *Vadose Zone Journal*, 25(4), e70131. \[[journal](https://doi.org/10.1002/vzj2.70131)\]
+- **Peter, J.**, Li, M., Brennan, J., Menendez, H., & **Moradi Rekabdarkolaee, H.** (2026). ASAS-NANP symposium: mathematical modeling in animal nutrition: review of time series techniques and machine learning models for advancing livestock production. *Journal of Animal Science*, 104, skaf439. \[[journal](https://doi.org/10.1093/jas/skaf439)\]
+- Giefer, C., Ma, L., & **Moradi Rekabdarkolaee, H.** (2026). Employing tensor regression for analyzing the effect of alcohol on the brain. *Arabian Journal of Mathematics*, 15(1), 193–204. \[[journal](https://doi.org/10.1007/s40065-025-00505-3)\]
+:::
+
+::: {.more-link}
+[All publications](publications.qmd)
+:::
+
+## Teaching
+
+```{=html}
+<div class="course-cols">
+<div>
+<h3>Fall 2026 at BGSU</h3>
+<div class="course-row"><span class="course-code">DATA 7440</span><div class="course-info"><strong>Advanced Topics in Data Mining</strong><small>Graduate course, Ph.D. in Data Science</small></div></div>
+<div class="course-row"><span class="course-code">BA 1600</span><div class="course-info"><strong>Business Mathematics and Computational Calculus</strong><small>Two sections</small></div></div>
+</div>
+<div>
+<h3>Open course materials</h3>
+<div class="course-row"><span class="course-code">STAT 460/560</span><div class="course-info"><strong><a href="https://github.com/hosseinmoradi100/Time-Series-Analysis" target="_blank">Time Series Analysis</a></strong><small>Lecture notes, South Dakota State University</small></div></div>
+<div class="course-row"><span class="course-code">Notes</span><div class="course-info"><strong><a href="https://github.com/hosseinmoradi100/Regression" target="_blank">Regression Models</a></strong><small>Lecture notes</small></div></div>
+<div class="course-row"><span class="course-code">Workshop</span><div class="course-info"><strong><a href="https://github.com/hosseinmoradi100/Hands-on-Workshop----Introduction-to-Data-Analysis-With-R" target="_blank">Introduction to Data Analysis with R</a></strong><small>Spring 2023, workshop materials</small></div></div>
+</div>
+</div>
+```
+
+::: {.more-link}
+[Teaching details](teaching.qmd)
+:::
+
+::::::

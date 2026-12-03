@@ -1,0 +1,503 @@
+/*-- scss:defaults --*/
+
+// Fonts: a geometric sans-serif for headings, Inter for body text
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+$headings-font-weight: 700;
+$font-size-root: 16px;
+
+// Cool palette: deep blue accent, with BGSU orange as a small highlight
+$body-bg: #ffffff;
+$body-color: #1c2430;
+$text-muted: #5b6675;
+$link-color: #135e7d;
+$primary: #135e7d;
+$border-color: #dfe5ec;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #3a4452;
+$navbar-hl: #135e7d;
+
+$footer-bg: #13202e;
+$footer-fg: #c9d3de;
+
+/*-- scss:rules --*/
+
+$accent: #135e7d;
+$highlight: #f26a21;      // BGSU orange, used for small accents only
+$highlight-text: #b9470b; // darker orange that is readable as text
+$line: #dfe5ec;
+$soft: #f3f6f9;
+$muted: #5b6675;
+$ink: #13202e;
+
+body {
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, .title {
+  font-family: $headings-font-family;
+  letter-spacing: -0.015em;
+}
+
+a {
+  text-underline-offset: 2px;
+}
+
+// ---- Header ----------------------------------------------------------------
+.navbar {
+  border-bottom: 1px solid $line;
+  box-shadow: none;
+}
+
+.navbar-brand .navbar-title {
+  font-family: $headings-font-family;
+  font-weight: 800;
+  font-size: 1.08rem;
+  color: $ink;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  font-size: 0.93rem;
+}
+
+.navbar .nav-link.active {
+  color: $accent !important;
+  box-shadow: inset 0 -2px 0 $highlight;
+}
+
+// ---- Page titles and section headings ---------------------------------------
+#title-block-header .title {
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+
+#title-block-header .subtitle {
+  color: $muted;
+  font-family: $font-family-sans-serif;
+  font-size: 1.05rem;
+}
+
+// Section headings carry a short orange bar above them
+h2 {
+  position: relative;
+  margin-top: 2.6rem;
+  padding-top: 0.9rem;
+  font-size: 1.45rem;
+  border-bottom: 0;
+}
+
+h2::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2.5rem;
+  height: 3px;
+  border-radius: 2px;
+  background: $highlight;
+}
+
+// ---- Home page: full-width banner --------------------------------------------
+.hero-band {
+  background: linear-gradient(135deg, #e9f1f6 0%, #f5f8fa 55%, #ffffff 100%);
+  border-bottom: 1px solid $line;
+  margin-bottom: 1rem;
+}
+
+.hero-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.8rem 1.5rem;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-portrait {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 0 0 0 2px $accent, 0 10px 30px rgba(19, 32, 46, 0.12);
+}
+
+.hero-name {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 0.45rem;
+  color: $ink;
+}
+
+.hero-role {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: $accent;
+  margin: 0;
+}
+
+.hero-dept {
+  color: $muted;
+  margin: 0.15rem 0 1rem;
+}
+
+.hero-intro {
+  max-width: 46rem;
+  font-size: 1.05rem;
+  margin-bottom: 1.3rem;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.42rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid $line;
+    background: #fff;
+    color: $body-color;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  a:hover {
+    border-color: $accent;
+    color: $accent;
+  }
+
+  a.primary {
+    background: $accent;
+    border-color: $accent;
+    color: #fff;
+  }
+
+  a.primary:hover {
+    background: darken($accent, 6%);
+    color: #fff;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+
+  .hero-links {
+    justify-content: center;
+  }
+
+  .hero-portrait {
+    width: 170px;
+    height: 170px;
+  }
+}
+
+.home-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+// ---- Biography and education ---------------------------------------------------
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2.2rem;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.edu-card {
+  background: $soft;
+  border-left: 4px solid $accent;
+  border-radius: 10px;
+  padding: 1.1rem 1.2rem;
+
+  h3 {
+    font-size: 1rem;
+    margin: 0 0 0.7rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    font-size: 0.92rem;
+    line-height: 1.45;
+    margin-bottom: 0.65rem;
+  }
+
+  li strong {
+    display: block;
+  }
+
+  li span {
+    color: $muted;
+  }
+}
+
+// ---- Research area cards -------------------------------------------------------
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+
+  @media (max-width: 991.98px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 575.98px) {
+    grid-template-columns: 1fr;
+  }
+
+  // Quarto may wrap raw HTML in a <p>; let the cards be the grid items
+  > p {
+    display: contents;
+  }
+}
+
+.area-card {
+  background: #fff;
+  border: 1px solid $line;
+  border-top: 3px solid $accent;
+  border-radius: 10px;
+  padding: 1.15rem 1.2rem;
+
+  i.bi {
+    display: block;
+    font-size: 1.5rem;
+    color: $accent;
+    margin-bottom: 0.45rem;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    margin: 0 0 0.35rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: $muted;
+  }
+}
+
+// "View all ..." links under a section
+.more-link {
+  margin-top: 0.9rem;
+  font-weight: 600;
+  font-size: 0.93rem;
+
+  a {
+    text-decoration: none;
+  }
+
+  a::after {
+    content: " \203A";
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+// ---- Courses as compact lists --------------------------------------------------
+.course-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.2rem;
+
+  > p {
+    display: contents;
+  }
+
+  h3 {
+    font-family: $font-family-sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $muted;
+    margin: 0 0 0.4rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .course-cols {
+    grid-template-columns: 1fr;
+  }
+}
+
+.course-row {
+  display: flex;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.7rem 0;
+  border-bottom: 1px dashed $line;
+}
+
+.course-code {
+  flex: 0 0 6.2rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: $highlight-text;
+}
+
+.course-info {
+  strong {
+    display: block;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  small {
+    color: $muted;
+  }
+}
+
+// ---- Tags (research page) ------------------------------------------------------
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.3rem;
+
+  span {
+    background: $soft;
+    color: #24425a;
+    border-radius: 4px;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.82rem;
+    font-weight: 500;
+  }
+}
+
+// ---- Contact card (contact page) ---------------------------------------------
+.contact-card {
+  max-width: 520px;
+  padding: 1.2rem 1.3rem;
+  background: $soft;
+  border-left: 4px solid $accent;
+  border-radius: 10px;
+
+  .card-label {
+    font-family: $headings-font-family;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 4.5rem 1fr;
+    gap: 0.4rem 0.7rem;
+    margin: 0;
+  }
+
+  dt {
+    font-weight: 500;
+    color: $muted;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+// ---- Student cards (listings) --------------------------------------------------
+.quarto-grid-item.card {
+  border: 1px solid $line;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quarto-grid-item.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(19, 32, 46, 0.08);
+}
+
+.quarto-grid-item .card-img-top img,
+.quarto-grid-item img.thumbnail-image {
+  object-fit: cover;
+}
+
+.quarto-grid-item .listing-title {
+  font-family: $headings-font-family;
+  font-weight: 700;
+}
+
+// ---- Recent publications on the home page --------------------------------------
+.pub-recent ul {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    border-left: 3px solid $line;
+    padding: 0.35rem 0 0.35rem 1rem;
+    margin-bottom: 0.8rem;
+    transition: border-color 0.15s ease;
+  }
+
+  li:hover {
+    border-left-color: $accent;
+  }
+}
+
+main ul li {
+  margin-bottom: 0.45rem;
+}
+
+// ---- Footer --------------------------------------------------------------------
+.nav-footer {
+  border-top: 0;
+  font-size: 0.88rem;
+  padding-top: 1.4rem;
+  padding-bottom: 1.4rem;
+}
+
+.nav-footer .nav-footer-left {
+  text-align: left;
+}
+
+.nav-footer strong {
+  color: #fff;
+}
+
+.nav-footer a {
+  color: #e6edf3;
+}
+
+.nav-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+// ---- Wide pages (Research): title and text use the same width as the cards ----
+body.wide-page main.content > #title-block-header {
+  grid-column: page-start / page-end;
+}

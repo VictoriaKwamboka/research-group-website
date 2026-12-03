@@ -1,0 +1,36 @@
+---
+title: "Prince Agyapong"
+subtitle: "Master's Student"
+lastname: "Agyapong"
+started: "2022"
+ended: "2024"
+position: "Statistician II, Pentara Corporation"
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/prince-agyapong-54b836237/
+---
+
+## Current position
+
+**Statistician II**, Pentara Corporation, Salt Lake City, Utah (2024–present). He designs and analyzes clinical trials in neurodegenerative diseases and oncology.
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2024)
+- **BS in Statistics**, University of Ghana (2020)
+
+## Work with the group
+
+As a research assistant (2024), he led a meta-analysis of how social determinants of health affect mortality among adults with end-stage kidney disease. He was also a graduate teaching assistant in statistics (2022–2023).
+
+## Publications with the group
+
+- **Agyapong, P.**, Longacre, L., Brooks, P., Moradi Rekabdarkolaee, H., Ngorsuraches, S., O’Connor, A., Michael, S., & Varilek, B. M. (2026). The Association of Social Determinants of Health on Mortality among Adults with End-Stage Kidney Disease: a Systematic Review and Meta-Analysis. *Journal of Racial and Ethnic Health Disparities*. \[[journal](https://doi.org/10.1007/s40615-026-02920-4)\]

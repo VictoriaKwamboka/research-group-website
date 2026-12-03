@@ -1,23 +1,17 @@
 ---
 title: "Contact"
-description-meta: "Reach out with questions and comments"
+description-meta: "Contact information for Hossein Moradi Rekabdarkolaee"
 title-block-banner: false
+toc: false
 ---
 
-<center>
-
-**Hossein Moradi Rekabdarkolaee**
-
-Department of Business Analytics, Economics and Information Systems
-
-Bowling Green State University
-
-[Your University]
-
-Address: [Your Address]
-
-Phone: [Your Phone]
-
-E-mail: [your-email@university.edu](mailto:your-email@university.edu)
-
-</center>
+```{=html}
+<div class="contact-card">
+<div class="card-label">Hossein Moradi Rekabdarkolaee, Ph.D.</div>
+<dl>
+<dt>Office</dt><dd>224 Maurer Center</dd>
+<dt>Dept.</dt><dd>Department of Business Analytics, Economics and Information Systems<br>Bowling Green State University<br>Bowling Green, OH 43403</dd>
+<dt>Email</dt><dd><a href="mailto:hmrekab@bgsu.edu">hmrekab@bgsu.edu</a></dd>
+</dl>
+</div>
+```

@@ -1,0 +1,40 @@
+---
+title: "Henrietta Adei Kotey"
+subtitle: "Graduate Student"
+lastname: "Kotey"
+started: "2024"
+ended: ""
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/henrietta-adei-kotey/
+---
+
+<!-- To show this section, delete this line and the closing arrow line below.
+## Research
+
+Two or three sentences on current research: topic, methods, application area, and any project or grant it belongs to.
+-->
+
+## Education
+
+- **MS in Statistics**, South Dakota State University (2024–2026)
+- **BSc in Mathematics**, Kwame Nkrumah University of Science and Technology (2022)
+
+## Previous roles and internships
+
+- **Research and Teaching Assistant**, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (2023–2024)
+- **National Service**, Ministry of Finance, Accra, Ghana (2022–2023)
+
+<!--
+## Publications
+
+- Add papers here, newest first.
+-->

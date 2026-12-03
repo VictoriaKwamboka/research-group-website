@@ -1,99 +1,67 @@
 project:
   type: website
   output-dir: docs
+  # Template placeholders (posts, Grants) are not built
+  render:
+    - "**/*.qmd"
+    - "!posts.qmd"
+    - "!projects.qmd"
+    - "!contact.qmd"
+    - "!posts/"
 
 # Meta
-description-meta: "Your Website Description"
-author-meta: "Your Name"
+description-meta: "Hossein Moradi Rekabdarkolaee, Ph.D., Bowling Green State University: statistical learning, dimension reduction and spatial statistics, and his research group."
+author-meta: "Hossein Moradi Rekabdarkolaee"
 
 website:
   title: "Hossein Moradi Rekabdarkolaee"
-  image: "files/images/hero-photo.svg"
-  description: "Your Website Description"
+  image: "files/images/moradi_bgsu_image.png"
+  description: "Hossein Moradi Rekabdarkolaee, Ph.D., Bowling Green State University: statistical learning, dimension reduction and spatial statistics, and his research group."
 
   navbar:
     background: light
-
-    left:
-      - text: About
-        menu:
-          - text: News
-            href: posts.qmd#category=news
-          - text: Events
-            href: posts.qmd#category=event
-          - text: Contact
-            href: contact.qmd
-      - text: Research
-        menu:
-          - text: List of Publications
-            href: publications.qmd
-          - text: Selected Papers
-            href: posts.qmd#category=paper
-          - text: Grants
-            href: projects.qmd
-      - text: Teaching
-        href: teaching.qmd
-      - text: Outreach
-        menu:
-        - text: Presentations
-          href: posts.qmd#category=presentation
+    right:
       - text: Group
         href: people.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Presentations
+        href: presentations.qmd
+      - text: Teaching
+        href: teaching.qmd
 
-    right:
-      - text: CV
-        href: files/nsf-biosketch.pdf
-      - icon: github
-        href: https://github.com/YOUR-USERNAME
-        target: _blank
-      - text: "{{< fa brands bluesky >}}"
-        href: https://bsky.app
-        target: _blank
-      - icon: rss
-        href: posts.xml
-        target: _blank
-
-  page-navigation: true
+  page-navigation: false
 
   page-footer:
-    left: "[Your Name](https://github.com/YOUR-USERNAME) &copy; <script>document.write(new Date().getFullYear())</script>"
-    center: ""
+    left: "**Hossein Moradi Rekabdarkolaee, Ph.D.**<br>Department of Business Analytics, Economics and Information Systems, Bowling Green State University"
     right:
-      - icon: github
-        href: https://github.com/YOUR-USERNAME
-        target: _blank
-      - text: "{{< fa brands bluesky >}}"
-        href: https://bsky.app
-        target: _blank
-      - icon: rss
-        href: posts.xml
-        target: _blank
+      - text: '<i class="bi bi-envelope"></i> Email'
+        href: mailto:hmrekab@bgsu.edu
+      - text: '<i class="ai ai-google-scholar"></i> Scholar'
+        href: https://scholar.google.com/citations?user=K95emBkAAAAJ&hl=en
+      - text: '<i class="ai ai-orcid"></i> ORCID'
+        href: https://orcid.org/0000-0003-3449-4953
+      - text: '<i class="bi bi-github"></i> GitHub'
+        href: https://github.com/hosseinmoradi100
 
-  search:
-    location: navbar
-    type: textbox
+  search: false
 
-  reader-mode: true
-
-  draft-mode: unlinked
-
-  repo-url: https://github.com/YOUR-USERNAME/YOUR-REPO
+  # Placeholder pages (template posts, Grants) are marked draft and left out of the site
+  draft-mode: gone
 
   open-graph: true
 
   twitter-card: true
 
-  site-url: "https://YOUR-USERNAME.github.io"
-
-  google-analytics:
-    tracking-id: ""  # Replace with your own tracking ID
-    anonymize-ip: true
+  site-url: "https://victoriakwamboka.github.io/research-group-website/"
 
 bibliography: references.bib
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: true
     footnotes-hover: true
@@ -104,5 +72,4 @@ format:
     link-external-icon: false
     link-external-newwindow: true
     email-obfuscation: javascript
-    link-external-filter: '^(?:http:|https:)\/\/YOUR-USERNAME\.github\.io\/custom'
     include-in-header: "files/includes/_academic.qmd"

@@ -1,0 +1,46 @@
+---
+title: "Ismail Adigun Olayemi"
+subtitle: "PhD Student"
+lastname: "Olayemi"
+started: "2026"
+ended: ""
+image: "photo.jpg"
+toc: false
+page-navigation: false
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/ismail-adigun-olayemi/
+---
+
+<!-- To show this section, delete this line and the closing arrow line below.
+## Research
+
+Two or three sentences on current research: topic, methods, application area, and any project or grant it belongs to.
+-->
+
+## Education
+
+- **PhD in Data Science**, Bowling Green State University (2026–present)
+- **MS in Applied Statistics and Operations Research**, Bowling Green State University (2021)
+- **BS in Economics**, Federal University of Agriculture, Abeokuta (2015)
+
+## Previous roles and internships
+
+- **Data Science Lead**, Owens Corning (2025–2026)
+- **Data Scientist**, Owens Corning, Toledo, Ohio (2021–2025)
+- **Global Information Services Intern (Analytics)**, Owens Corning (Summer 2021)
+- **Graduate Teaching Assistant**, Bowling Green State University (2019–2021)
+- **Financial and Performance Management Analyst**, AXA Mansard, Nigeria (2018–2019)
+- **Research Assistant**, Centre for Econometric and Allied Research, University of Ibadan (2017–2018)
+- **Corporate Planning and Development**, Tertiary Education Trust Fund (TETFund), Abuja (2016–2017)
+
+<!--
+## Publications
+
+- Add papers here, newest first.
+-->
